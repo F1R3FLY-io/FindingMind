@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Manufacture: A Logic With Its Adequacy Theorem · Finding Mind</title>
+<link rel="canonical" href="https://findingmind.io/read/23-the-manufacture-a-logic-with-its-adequacy-theo.html">
+<meta name="description" content="The Manufacture: A Logic With Its Adequacy Theorem">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../book.css">
+<link rel="stylesheet" href="../katex/katex.min.css">
+<script defer src="../katex/katex.min.js"></script>
+<script defer src="../katex/auto-render.min.js"></script>
+<script defer src="../macros.js"></script>
+<script defer src="../reader.js"></script>
+</head>
+<body class="readpage">
+
+<a class="skip" href="#main">Skip to text</a>
+<div class="reader">
+<nav class="rail" aria-label="Contents"><div class="rail-in"><a class="rail-home" href="../index.html">Finding Mind</a><a class="rail-util" href="ledger.html">The ledger</a><a class="rail-util" href="contact.html">Comments</a><h2 class="rail-act">The Pledge</h2><a class="rail-ch" href="permitted-say.html"><span class="rn rn-i">⁂</span><span class="rt">The Permitted Say</span></a><a class="rail-ch" href="01-prolegomena-to-finding-mind.html"><span class="rn">1</span><span class="rt">Prolegomena to Finding Mind</span></a><a class="rail-ch" href="02-the-ordinary-world.html"><span class="rn">2</span><span class="rt">The Ordinary World</span></a><a class="rail-ch" href="03-information-causation-and-the-blind-spot.html"><span class="rn">3</span><span class="rt">Information, Causation, and the Blind Spot</span></a><a class="rail-ch" href="04-finding-the-shape.html"><span class="rn">4</span><span class="rt">Finding the Shape</span></a><a class="rail-ch" href="05-inside-and-outside-and-what-it-means-to-assume.html"><span class="rn">5</span><span class="rt">Inside and Outside, and What it Means to Assume the Virtue</span></a><a class="rail-ch" href="06-four-stories-and-the-one-i-was-already-telling.html"><span class="rn">6</span><span class="rt">Four Stories, and the One i Was Already Telling</span></a><a class="rail-ch" href="how-to-read-this-book.html"><span class="rn rn-i">⁂</span><span class="rt">How to Read This Book</span></a><a class="rail-ch" href="related-work-and-where-this-differs.html"><span class="rn rn-i">⁂</span><span class="rt">Related Work, and Where This Differs</span></a><h2 class="rail-act">The Turn</h2><a class="rail-ch" href="foam-born.html"><span class="rn rn-i">⁂</span><span class="rt">The Foam-Born</span></a><h3 class="rail-part">The Machinery: From GSLTs to Cost-Accounted Theories</h3><a class="rail-ch" href="07-what-a-language-presentation-is-and-why-it-com.html"><span class="rn">7</span><span class="rt">What a Language Presentation Is, and Why It Comes First</span></a><a class="rail-ch" href="08-graph-structured-lambda-theories.html"><span class="rn">8</span><span class="rt">Graph-Structured Lambda Theories</span></a><a class="rail-ch" href="09-interactive-gslts-and-the-site-of-interaction.html"><span class="rn">9</span><span class="rt">Interactive GSLTs, and the Site of Interaction</span></a><a class="rail-ch" href="10-continued-interactive-gslts.html"><span class="rn">10</span><span class="rt">Continued Interactive GSLTs</span></a><a class="rail-ch" href="11-the-category-of-gslts.html"><span class="rn">11</span><span class="rt">The Category of GSLTs</span></a><a class="rail-ch" href="12-the-cost-monad.html"><span class="rn">12</span><span class="rt">The Cost Monad</span></a><a class="rail-ch" href="13-the-history-monad.html"><span class="rn">13</span><span class="rt">The History Monad</span></a><a class="rail-ch" href="14-grading-from-weight-maps-to-the-where-clause.html"><span class="rn">14</span><span class="rt">Grading: From Weight Maps to the Where-Clause</span></a><a class="rail-ch" href="15-interventions-at-the-cut.html"><span class="rn">15</span><span class="rt">Interventions at the Cut</span></a><a class="rail-ch" href="16-cost-accounted-rho.html"><span class="rn">16</span><span class="rt">Cost-Accounted Rho</span></a><a class="rail-ch" href="17-conversion-enzymes-and-the-virtual-token.html"><span class="rn">17</span><span class="rt">Conversion, Enzymes, and the Virtual Token</span></a><a class="rail-ch" href="18-the-labeled-transition-system-and-context-deco.html"><span class="rn">18</span><span class="rt">The Labeled Transition System and Context-Decorated HML</span></a><a class="rail-ch" href="19-what-goes-into-a-logic.html"><span class="rn">19</span><span class="rt">What Goes Into a Logic</span></a><a class="rail-ch" href="20-scopes-and-the-fixed-points-that-generate-them.html"><span class="rn">20</span><span class="rt">Scopes, and the Fixed Points that Generate Them</span></a><a class="rail-ch" href="21-generating-type-systems-oslf-and-the-hypercube.html"><span class="rn">21</span><span class="rt">Generating Type Systems: OSLF and the Hypercube</span></a><a class="rail-ch" href="22-instruments-making-structure-visible-to-bisimu.html"><span class="rn">22</span><span class="rt">Instruments: Making Structure Visible to Bisimulation</span></a><a class="rail-ch" aria-current="page" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html"><span class="rn">23</span><span class="rt">The Manufacture: A Logic With Its Adequacy Theorem</span></a><h3 class="rail-part">Realization: From the Calculus to the Machine</h3><a class="rail-ch" href="24-the-store-is-the-denotation.html"><span class="rn">24</span><span class="rt">The Store Is the Denotation</span></a><a class="rail-ch" href="25-names-without-names-combinators-and-the-matrix.html"><span class="rn">25</span><span class="rt">Names Without Names: Combinators and the Matrix Machine</span></a><a class="rail-ch" href="26-what-the-machine-prices.html"><span class="rn">26</span><span class="rt">What the Machine Prices</span></a><h3 class="rail-part">Ecology as Cognitive Architecture</h3><a class="rail-ch" href="27-the-mortal-scientist.html"><span class="rn">27</span><span class="rt">The Mortal Scientist</span></a><a class="rail-ch" href="28-learning-to-play.html"><span class="rn">28</span><span class="rt">Learning to Play</span></a><a class="rail-ch" href="29-composing-learners.html"><span class="rn">29</span><span class="rt">Composing Learners</span></a><a class="rail-ch" href="30-enzymes-and-individuals.html"><span class="rn">30</span><span class="rt">Enzymes and Individuals</span></a><a class="rail-ch" href="31-a-network-that-learns-by-rewriting.html"><span class="rn">31</span><span class="rt">A Network That Learns by Rewriting</span></a><a class="rail-ch" href="32-tubular-agents.html"><span class="rn">32</span><span class="rt">Tubular Agents</span></a><h3 class="rail-part">Suffering: Homeostasis and the Learner&#x27;s Own Account</h3><a class="rail-ch" href="33-suffering-a-learner-s-view-of-its-own-account.html"><span class="rn">33</span><span class="rt">Suffering: A Learner’s View of Its Own Account</span></a><h3 class="rail-part">Situating the Learner: A Variety of Possible Physics</h3><a class="rail-ch" href="34-the-learner-s-world-already-has-a-physics.html"><span class="rn">34</span><span class="rt">The Learner’s World Already Has a Physics</span></a><a class="rail-ch" href="35-the-reversibility-construction.html"><span class="rn">35</span><span class="rt">The Reversibility Construction</span></a><a class="rail-ch" href="36-causal-structure-and-time.html"><span class="rn">36</span><span class="rt">Causal Structure and Time</span></a><a class="rail-ch" href="37-decoration-one-map-many-semirings.html"><span class="rn">37</span><span class="rt">Decoration: One Map, Many Semirings</span></a><a class="rail-ch" href="38-conservation-and-what-it-costs-to-have-it.html"><span class="rn">38</span><span class="rt">Conservation, and What It Costs to Have It</span></a><a class="rail-ch" href="39-extended-modal-operators.html"><span class="rn">39</span><span class="rt">Extended Modal Operators</span></a><a class="rail-ch" href="40-complex-amplitudes-and-where-the-coherence-is.html"><span class="rn">40</span><span class="rt">Complex Amplitudes, and Where the Coherence Is</span></a><a class="rail-ch" href="41-synthesis-the-full-structure.html"><span class="rn">41</span><span class="rt">Synthesis: The Full Structure</span></a><a class="rail-ch" href="42-entropy-and-the-cost-of-staying-level.html"><span class="rn">42</span><span class="rt">Entropy, and the Cost of Staying Level</span></a><a class="rail-ch" href="43-discussion-and-future-directions.html"><span class="rn">43</span><span class="rt">Discussion and Future Directions</span></a><h3 class="rail-part">Why Scientists Get Misled: Emergent Ontology in Massive Agent Populations</h3><a class="rail-ch" href="44-introduction.html"><span class="rn">44</span><span class="rt">Introduction</span></a><a class="rail-ch" href="45-ontological-isolation.html"><span class="rn">45</span><span class="rt">Ontological Isolation</span></a><a class="rail-ch" href="46-agents-and-the-scientific-method.html"><span class="rn">46</span><span class="rt">Agents and the Scientific Method</span></a><a class="rail-ch" href="47-behavioral-primes.html"><span class="rn">47</span><span class="rt">Behavioral Primes</span></a><a class="rail-ch" href="48-massive-populations-and-communication-degradat.html"><span class="rn">48</span><span class="rt">Massive Populations and Communication Degradation</span></a><a class="rail-ch" href="49-the-logical-topology-and-compactness.html"><span class="rn">49</span><span class="rt">The Logical Topology and Compactness</span></a><a class="rail-ch" href="50-coherence-clusters-and-their-nerve.html"><span class="rn">50</span><span class="rt">Coherence Clusters and Their Nerve</span></a><a class="rail-ch" href="51-the-apparent-ontology.html"><span class="rn">51</span><span class="rt">The Apparent Ontology</span></a><a class="rail-ch" href="52-open-gaps-and-future-work.html"><span class="rn">52</span><span class="rt">Open Gaps and Future Work</span></a><a class="rail-ch" href="53-discussion.html"><span class="rn">53</span><span class="rt">Discussion</span></a><h3 class="rail-part">Origins of Life: Assembly Theory, Phase Transitions, and Replication</h3><a class="rail-ch" href="54-introduction.html"><span class="rn">54</span><span class="rt">Introduction</span></a><a class="rail-ch" href="55-assembly-theory-causal-depth-and-copy-number.html"><span class="rn">55</span><span class="rt">Assembly Theory: Causal Depth and Copy Number</span></a><a class="rail-ch" href="56-replication-as-a-fixed-point.html"><span class="rn">56</span><span class="rt">Replication as a Fixed Point</span></a><a class="rail-ch" href="57-smith-s-phase-transition-and-the-density-of-at.html"><span class="rn">57</span><span class="rt">Smith’s Phase Transition and the Density of Attractors</span></a><a class="rail-ch" href="58-metabolism-energy-gradients-and-the-ecosystem.html"><span class="rn">58</span><span class="rt">Metabolism, Energy Gradients, and the Ecosystem</span></a><a class="rail-ch" href="59-assembly-index-and-the-depth-of-the-fractal-le.html"><span class="rn">59</span><span class="rt">Assembly Index and the Depth of the Fractal Learner</span></a><a class="rail-ch" href="60-scope-and-manufacture.html"><span class="rn">60</span><span class="rt">Scope and Manufacture</span></a><a class="rail-ch" href="61-open-gaps.html"><span class="rn">61</span><span class="rt">Open Gaps</span></a><a class="rail-ch" href="62-discussion.html"><span class="rn">62</span><span class="rt">Discussion</span></a><h3 class="rail-part">Conclusion</h3><a class="rail-ch" href="what-has-been-built.html"><span class="rn rn-i">⁂</span><span class="rt">What Has Been Built</span></a><a class="rail-ch" href="a-view-from-inside-the-framework.html"><span class="rn rn-i">⁂</span><span class="rt">A View from Inside the Framework</span></a><a class="rail-ch" href="what-remains-to-be-done.html"><span class="rn rn-i">⁂</span><span class="rt">What Remains to Be Done</span></a><h2 class="rail-act">The Prestige</h2><a class="rail-ch" href="begotten.html"><span class="rn rn-i">⁂</span><span class="rt">begotten not made</span></a><h3 class="rail-part">The Method, and What It Left Out</h3><a class="rail-ch" href="63-how-the-trick-was-done.html"><span class="rn">63</span><span class="rt">How the Trick Was Done</span></a><a class="rail-ch" href="64-everything-so-far-was-turing-complete.html"><span class="rn">64</span><span class="rt">Everything So Far Was Turing Complete</span></a><a class="rail-ch" href="65-the-tower-of-oracle-extensions.html"><span class="rn">65</span><span class="rt">The Tower of Oracle Extensions</span></a><a class="rail-ch" href="66-not-every-cut-is-an-aperture.html"><span class="rn">66</span><span class="rt">Not Every Cut Is an Aperture</span></a><a class="rail-ch" href="67-where-does-agency-live.html"><span class="rn">67</span><span class="rt">Where Does Agency Live?</span></a><a class="rail-ch" href="68-choice-principles-are-the-types-schedulers-are.html"><span class="rn">68</span><span class="rt">Choice Principles are the Types; Schedulers are the Terms</span></a><a class="rail-ch" href="69-consciousness-and-the-world-it-comes-with.html"><span class="rn">69</span><span class="rt">Consciousness, and the World It Comes With</span></a><a class="rail-ch" href="70-what-these-chapters-owe.html"><span class="rn">70</span><span class="rt">What These Chapters Owe</span></a><h3 class="rail-part">Reference, Simulation, Reception, and a Future Metaphysics</h3><a class="rail-ch" href="71-what-a-symbol-system-would-have-to-be.html"><span class="rn">71</span><span class="rt">What a Symbol System Would Have to Be</span></a><a class="rail-ch" href="72-on-lying-as-the-origin-of-meaning.html"><span class="rn">72</span><span class="rt">On Lying as the Origin of Meaning</span></a><a class="rail-ch" href="73-four-pressures-one-ledger.html"><span class="rn">73</span><span class="rt">Four Pressures, One Ledger</span></a><a class="rail-ch" href="74-breath-and-consent.html"><span class="rn">74</span><span class="rt">Breath and Consent</span></a><a class="rail-ch" href="75-if-this-is-a-simulation-which-kind.html"><span class="rn">75</span><span class="rt">If This Is a Simulation, Which Kind</span></a><a class="rail-ch" href="76-what-it-is-like-to-be-a-bot.html"><span class="rn">76</span><span class="rt">What It Is Like to Be a Bot</span></a><a class="rail-ch" href="77-how-life-like-is-life-like-enough.html"><span class="rn">77</span><span class="rt">How Life-Like Is Life-Like Enough?</span></a><a class="rail-ch" href="78-inhabiting-choice.html"><span class="rn">78</span><span class="rt">Inhabiting Choice</span></a><a class="rail-ch" href="79-any-future-metaphysics.html"><span class="rn">79</span><span class="rt">Any Future Metaphysics</span></a><a class="rail-ch" href="right-sizing.html"><span class="rn rn-i">⁂</span><span class="rt">Right-Sizing</span></a></div></nav>
+<main id="main" class="text ">
+<header class="chead"><p class="kicker">Chapter 23</p><h1>The Manufacture: A Logic With Its Adequacy Theorem</h1></header>
+<p>Chapter <a class="xref" href="19-what-goes-into-a-logic.html#top" data-ref="sec:oslf-inputs">19</a> ended on a debt. It said that the logic of
+Chapter <a class="xref" href="18-the-labeled-transition-system-and-context-deco.html#top" data-ref="sec:lts-hml">18</a> had been given and its manufacture had not, and that until
+the manufacture was written down the reader was entitled to regard the logic as
+postulated. Chapter <a class="xref" href="21-generating-type-systems-oslf-and-the-hypercube.html#top" data-ref="ch:hypercube">21</a> added a second debt: every claim of adequacy
+in this book carries an index that had not yet been written.
+Chapter <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#top" data-ref="ch:obsext">22</a> supplied the index. This chapter supplies the manufacture,
+and it closes the Machinery because every earlier chapter of the part is an input to
+it.</p>
+<p>The construction takes a theory, a statement of what the observer may open, and a
+choice of how witnesses are collected. It returns a spatial–behavioral logic, and
+it returns that logic together with a theorem: two terms satisfy the same formulae
+if and only if they are bisimilar, for the notion of bisimilarity that the
+collection determines. The theorem is proved once, for all three collections this
+book uses.</p>
+<p>The material follows the research note [<a class="cite" href="bibliography.html#bib-OSLFnote" data-cite="OSLFnote">361</a>], which gives the details
+that are abbreviated here. Results are marked {<span class="sc">proved</span>} when the proof is in
+this chapter, {<span class="sc">inherited</span>} when it is proved in Chapter <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#top" data-ref="ch:obsext">22</a> or its
+source under the hypotheses stated there, {<span class="sc">sketch</span>} when the argument is
+indicated and not carried out, and {<span class="sc">open</span>} otherwise.
+Section <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#sec-23-12" data-ref="os:sec:status">23.12</a> gathers the marks in one table.</p>
+<h2 id="sec-23-1"><span class="secnum">23.1</span> The program</h2>
+<p>The name <em>Operational Semantics in Logical Form</em> echoes Abramsky’s
+<em>Domain Theory in Logical Form</em> [<a class="cite" href="bibliography.html#bib-abramsky1991domain" data-cite="abramsky1991domain">7</a>], which showed that a
+denotational semantics, given as a domain equation, determines a program logic.
+OSLF asks for the same thing one level down, where most languages are defined:
+start from a grammar, a set of structural equations and a set of rewrite rules, and
+<em>derive</em> the logic. Six commitments organize the program, and each has a
+place in this book where it is discharged.</p>
+<ol><li id="item-1-1"><p><strong>Logic is built, not postulated.</strong> One begins with computations, asks
+which computations <em>witness</em> a formula, and lets the formula denote the
+collection of its witnesses [<a class="cite" href="bibliography.html#bib-Zeus" data-cite="Zeus">38</a>]. Every connective is then an operation on
+computations.</p></li><li id="item-1-2"><p><strong>A logic has three components.</strong> A connective is a <em>collection</em>
+connective, inherited from the way witnesses are aggregated; a <em>structural</em>
+connective, one per term constructor; or a <em>behavioral</em> connective, one per
+context in which a rewrite can fire. The language determines the second and third.
+The first is a choice.</p></li><li id="item-1-3"><p><strong>Computation is presented as a GSLT.</strong> Its behavioral equivalence is
+bisimilarity of the transition system whose labels are the minimal contexts
+enabling a rewrite (Chapters <a class="xref" href="08-graph-structured-lambda-theories.html#top" data-ref="ch:gslt">8</a> and <a class="xref" href="18-the-labeled-transition-system-and-context-deco.html#top" data-ref="sec:lts-hml">18</a>).</p></li><li id="item-1-4"><p><strong>The logic is generated by an algorithm, and the algorithm is a
+family.</strong> Chapter <a class="xref" href="21-generating-type-systems-oslf-and-the-hypercube.html#top" data-ref="ch:hypercube">21</a> developed the member whose output is a type
+system. This chapter develops the member whose specification is adequacy.</p></li><li id="item-1-5"><p><strong>What an observer may do is a parameter.</strong> Which constructors an
+observer may take apart is an input, and the adequate logic changes with it
+(Chapter <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#top" data-ref="ch:obsext">22</a>).</p></li><li id="item-1-6"><p><strong>The construction is realized in a language.</strong> The generated logic is
+the condition language of the <code>where</code> clause of Chapter <a class="xref" href="14-grading-from-weight-maps-to-the-where-clause.html#top" data-ref="ch:grading">14</a>: a
+crisp condition is a formula, and a graded condition is the weight a formula is
+compared against.</p></li></ol>
+<p>The two members of the family that existed before this one are Native Type
+Theory [<a class="cite" href="bibliography.html#bib-NT" data-cite="NT">362</a>] and the Hypercube [<a class="cite" href="bibliography.html#bib-Hypercube" data-cite="Hypercube">363</a>]. Neither comes with an adequacy
+theorem (Remark <a class="xref" href="21-generating-type-systems-oslf-and-the-hypercube.html#remark-21-1" data-ref="ob:rem:no-adequacy">21.1</a>). The member wanted here is the one whose
+specification is the theorem:</p>
+<div class="pullquote"><p><em>Given a GSLT and a collection, produce a spatial–behavioral logic whose
+logical equivalence is the context-labeled bisimilarity derived from that GSLT.</em></p></div>
+<h2 id="sec-23-2"><span class="secnum">23.2</span> Inputs</h2>
+<p>There are three inputs. The first is an interactive GSLT
+\(\GSLT = (\Sigma,\eqs,R)\) with cut \(\Cut\), in the sense of
+Chapter <a class="xref" href="09-interactive-gslts-and-the-site-of-interaction.html#top" data-ref="ch:igslt">9</a>. The second is an observation signature
+\(\Ob \subseteq \Sigma\) of first-order constructors, as in
+Definition <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#definition-22-3" data-ref="ox:def:ext">22.3</a>: the constructors an observer is permitted to take
+apart. The third is new to this chapter.</p>
+<section class="thm plain thm-definition" id="definition-23-1" data-kind="Definition" data-num="23.1"><header><span class="thm-kind">Definition 23.1</span> <span class="thm-name">Collection</span><a class="permalink" href="#definition-23-1" aria-label="Link to Definition 23.1">¶</a></header><p>
+Let \(\Semi\) be a semiring. For a set \(X\), \(\osM(X)\) is the set of finitely
+supported functions \(\mu : X \to \Semi\); for \(A \subseteq X\) write
+\(\mu(A) = \sum_{x \in A}\mu(x)\), a finite sum. The <em>natural preorder</em> of
+\(\Semi\) is
+<span class="math-d">\[r \sqsubseteq s \quad\Longleftrightarrow\quad \exists r'.\; r + r' = s .\]</span>
+\(\Semi\) is <em>positive</em> when \(\sqsubseteq\) is antisymmetric.</p></section>
+<p>For \(\Semi = \Bool\) the collection \(\osM(X)\) is the finite powerset; for
+\(\Semi = \mathbb{N}\) it is finite multisets; for \(\Semi = \Rnn\) it is finite
+measures, with finite distributions the part of total weight one. These are the
+three collections this book uses, and they are the cases the theorem covers. Only
+the additive structure of \(\Semi\) is used below.</p>
+<section class="thm remarkish thm-remark" id="remark-23-1" data-kind="Remark" data-num="23.1"><header><span class="thm-kind">Remark 23.1</span> <span class="thm-name">What positivity excludes</span><a class="permalink" href="#remark-23-1" aria-label="Link to Remark 23.1">¶</a></header><p>
+\(\Bool\), \(\mathbb{N}\) and \(\Rnn\) are positive, with \(\sqsubseteq\) the usual order. A
+positive semiring is zero-sum-free: if \(r + r' = 0\) then
+\(r \sqsubseteq 0 \sqsubseteq r\), so \(r = 0\). Rings are not positive: in
+\(\mathbb{Z}\) or \(\mathbb{C}\) every element is below every other. Signed and complex
+weights therefore leave the scope of the theorem at this definition. The reason is
+the one Corollary <a class="xref" href="14-grading-from-weight-maps-to-the-where-clause.html#corollary-14-1" data-ref="gw:cor:adequacy">14.1</a> met from the other side: where weights can
+cancel, a reachable branch can carry total weight zero, and a logic that reads
+weights cannot see it. Chapter <a class="xref" href="40-complex-amplitudes-and-where-the-coherence-is.html#top" data-ref="sec:quantum">40</a> takes up what happens beyond that
+line.</p></section>
+<p>A <em>weight decoration</em> \(w\) assigns a non-zero element of \(\Semi\) to each
+derivation of the transition system defined below. For \(\Bool\) and \(\mathbb{N}\) the
+trivial decoration \(w \equiv 1\) is the only one of interest. For \(\Rnn\) the
+decoration is the rate that a graded clause supplies (Chapter <a class="xref" href="14-grading-from-weight-maps-to-the-where-clause.html#top" data-ref="ch:grading">14</a>).</p>
+<h2 id="sec-23-3"><span class="secnum">23.3</span> Step one: the observer extension</h2>
+<p>The first step is the construction of Chapter <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#top" data-ref="ch:obsext">22</a>, used without
+change. From \(\GSLT\) and \(\Ob\) form \(\Obs(\GSLT,\Ob)\) by
+Definition <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#definition-22-3" data-ref="ox:def:ext">22.3</a>: for each \(C \in \Ob\) add the former \(\args_C\), the
+probe atoms \(\Ask_C\), \(\Get_{C,i}\) and \(\Bld_C\), and the three administrative
+rules. By Proposition <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#proposition-22-1" data-ref="ox:prop:still">22.1</a> the result is again an interactive GSLT
+with the same cut. Write \(\osask_C\) for the context \(\Cut(\Ask_C,-)\) and
+\(\osget_{C,i}\) for \(\Cut(\Get_{C,i},-)\).</p>
+<p>This step is where the structural questions become interactions. After it, there
+is nothing to ask about a term except what it does in a context, and so one kind
+of modality will serve for structure and behavior alike. The extension is not
+capability-safe as it stands (§<a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#sec-22-10" data-ref="ox:sec:security">22.10</a>); the repair sketched there
+changes which probes an observer holds and nothing in what follows.</p>
+<h2 id="sec-23-4"><span class="secnum">23.4</span> Step two: the weighted transition system</h2>
+<p>Let \(\osT\) be the set of closed terms of \(\Obs(\GSLT,\Ob)\) modulo \(=_{\eqs}\), of all
+sorts. Chapter <a class="xref" href="18-the-labeled-transition-system-and-context-deco.html#top" data-ref="sec:lts-hml">18</a> fixed the label discipline: a transition
+\(t \xrightarrow{c} u\) is asserted when \(c\) is a least context enabling a rewrite of
+\(c[t]\). A label is a context, and contexts are terms with a hole, so labels are
+taken modulo \(=_{\eqs}\) like every other term
+(Remark <a class="xref" href="18-the-labeled-transition-system-and-context-deco.html#remark-18-2" data-ref="lts:rem:higherorder">18.2</a>). Write \(\osLab\) for the set of labels.</p>
+<section class="thm plain thm-definition" id="definition-23-2" data-kind="Definition" data-num="23.2"><header><span class="thm-kind">Definition 23.2</span> <span class="thm-name">Derivation</span><a class="permalink" href="#definition-23-2" aria-label="Link to Definition 23.2">¶</a></header><p>
+A <em>derivation</em> of \(t\) at label \(c\) is a pair of a rule and a minimal enabling
+square for it, up to isomorphism of squares. \(\osDer(t,c)\) is the set of
+derivations of \(t\) at \(c\), and \(\ostgt(d) \in \osT\) is the target of the derivation
+\(d\).</p></section>
+<p>A derivation is a selection of a redex, and two derivations may have one target: a
+term with two copies of the same redex has two derivations and one reduct. The
+difference is invisible when \(\Semi = \Bool\). It is the entire content of the
+construction when \(\Semi = \mathbb{N}\), as §<a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#sec-22-9" data-ref="ox:sec:cautions">22.9</a> warned.</p>
+<p>Two conditions are assumed throughout. The first is
+Condition <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#condition-22-1" data-ref="ox:cond:rpo">22.1</a>, applied to \(\Obs(\GSLT,\Ob)\): the relative pushouts
+that define the labels exist. The second is new.</p>
+<section class="thm plain thm-condition" id="condition-23-1" data-kind="Condition" data-num="23.1"><header><span class="thm-kind">Condition 23.1</span> <span class="thm-name">Finitely many derivations</span><a class="permalink" href="#condition-23-1" aria-label="Link to Condition 23.1">¶</a></header><p>
+For every \(t \in \osT\) and \(c \in \osLab\), the set \(\osDer(t,c)\) is well defined on
+the \(=_{\eqs}\)-class of \(t\) and is finite.</p></section>
+<p>Condition <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#condition-23-1" data-ref="os:cond:fin">23.1</a> asks that matching modulo \(\eqs\) be finitary. It holds
+when \(\eqs\) makes the cut associative and commutative with a unit and terms are
+finite. It fails when \(\eqs\) contains an unfolding law for replication, since such
+a term has infinitely many decompositions (Remark <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#remark-22-7" data-ref="ox:rem:branching">22.7</a>);
+Remark <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#remark-23-5" data-ref="os:rem:infinitary">23.5</a> says what replaces it. The condition bounds the
+derivations <em>per label</em>. A term may have infinitely many labels, and in a
+higher-order calculus it always does.</p>
+<section class="thm plain thm-definition" id="definition-23-3" data-kind="Definition" data-num="23.3"><header><span class="thm-kind">Definition 23.3</span> <span class="thm-name">Derived weighted transition system</span><a class="permalink" href="#definition-23-3" aria-label="Link to Definition 23.3">¶</a></header><p>
+Given a weight decoration \(w\), define \(\delta : \osT \to \osM(\osT)^{\osLab}\) by
+<span class="math-d">\[\delta(t)(c)(u) \;=\; \sum_{\substack{d \in \osDer(t,c)\\ \ostgt(d) = u}} w(d).\]</span></p></section>
+<p>By Condition <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#condition-23-1" data-ref="os:cond:fin">23.1</a> the sum is finite and \(\delta(t)(c)\) has finite
+support, so \(\delta\) is a coalgebra for the functor
+\(X \mapsto \osM(X)^{\osLab}\) on sets. This coalgebra is the only semantic object in
+the chapter. In the three instances:</p>
+<div class="centered"><div class="tablewrap"><table><thead><tr><th>\(\Semi\)</th><th>decoration</th><th>\(\delta(t)(c)(u)\)</th></tr></thead><tbody><tr><td>\(\Bool\)</td><td>trivial</td><td>whether \(t \xrightarrow{c} u\)</td></tr><tr><td>\(\mathbb{N}\)</td><td>trivial</td><td>the number of derivations of \(t\) at \(c\) with target \(u\)</td></tr><tr><td>\(\Rnn\)</td><td>rates</td><td>the total rate from \(t\) to \(u\) at \(c\)</td></tr><tr><td>\(\Rnn\), normalized</td><td>rates</td><td>the probability of reaching \(u\), given that a \(c\)-step
+is taken</td></tr></tbody></table></div></div>
+<p>The normalized system divides \(\delta(t)(c)\) by its total weight wherever that is
+non-zero. It is again an \(\Rnn\)-weighted system, so distributions need no separate
+treatment.</p>
+<section class="thm plain thm-lemma" id="lemma-23-1" data-kind="Lemma" data-num="23.1"><header><span class="thm-kind">Lemma 23.1</span> <span class="thm-name">Support; {<span class="sc">proved</span>}</span><a class="permalink" href="#lemma-23-1" aria-label="Link to Lemma 23.1">¶</a></header><p>
+If \(\Semi\) is positive then \(\delta(t)(c)(A) \neq 0\) if and only if
+\(t \xrightarrow{c} u\) for some \(u \in A\).</p></section>
+<section class="proof"><header>Proof</header><p>Decorations are non-zero, and in a zero-sum-free semiring a finite sum is zero only
+if every summand is. So \(\delta(t)(c)(u) \neq 0\) if and only if some derivation has
+target \(u\), and \(\delta(t)(c)(A) \neq 0\) if and only if \(\delta(t)(c)(u) \neq 0\) for
+some \(u \in A\).</p></section>
+<h2 id="sec-23-5"><span class="secnum">23.5</span> Bisimilarity, for each collection</h2>
+<section class="thm plain thm-definition" id="definition-23-4" data-kind="Definition" data-num="23.4"><header><span class="thm-kind">Definition 23.4</span> <span class="thm-name">\(\Semi\)-bisimulation</span><a class="permalink" href="#definition-23-4" aria-label="Link to Definition 23.4">¶</a></header><p>
+An equivalence relation \(\mathcal{B}\) on \(\osT\) is an <em>\(\Semi\)-bisimulation</em>
+when \(t \mathrel{\mathcal{B}} t'\) implies, for every label \(c\) and every
+\(\mathcal{B}\)-class \(B\),
+<span class="math-d">\[\delta(t)(c)(B) \;=\; \delta(t')(c)(B).\]</span>
+Terms \(t,t'\) are <em>\(\Semi\)-bisimilar</em>, written \(t \osbis t'\), when some
+\(\Semi\)-bisimulation relates them.</p></section>
+<p>This is behavioral equivalence for coalgebras of the functor
+above [<a class="cite" href="bibliography.html#bib-rutten" data-cite="rutten">85</a>]. For the three semirings of interest it coincides with
+coalgebraic bisimilarity defined by spans [<a class="cite" href="bibliography.html#bib-GummSchroeder01" data-cite="GummSchroeder01">366</a>].</p>
+<section class="thm plain thm-lemma" id="lemma-23-2" data-kind="Lemma" data-num="23.2"><header><span class="thm-kind">Lemma 23.2</span> <span class="thm-name">{<span class="sc">proved</span>}</span><a class="permalink" href="#lemma-23-2" aria-label="Link to Lemma 23.2">¶</a></header><p>
+\(\osbis\) is an \(\Semi\)-bisimulation, and hence the largest one.</p></section>
+<section class="proof"><header>Proof</header><p>Let \(\mathcal{B}\) be the join, in the lattice of equivalence relations, of all
+\(\Semi\)-bisimulations. Each \(\mathcal{B}\)-class \(B\) is a union of
+\(\mathcal{B}_i\)-classes for each \(\Semi\)-bisimulation \(\mathcal{B}_i\). If
+\(t \mathrel{\mathcal{B}_i} t'\) then, summing over the finitely many
+\(\mathcal{B}_i\)-classes inside \(B\) that meet
+\(\supp\delta(t)(c) \cup \supp\delta(t')(c)\), we get
+\(\delta(t)(c)(B) = \delta(t')(c)(B)\). A pair in \(\mathcal{B}\) is joined by a finite
+chain of such steps, and the equality passes along the chain. So \(\mathcal{B}\) is
+an \(\Semi\)-bisimulation, and it contains every other.</p></section>
+<section class="thm plain thm-proposition" id="proposition-23-1" data-kind="Proposition" data-num="23.1"><header><span class="thm-kind">Proposition 23.1</span> <span class="thm-name">The three instances; {<span class="sc">proved</span>} / standard</span><a class="permalink" href="#proposition-23-1" aria-label="Link to Proposition 23.1">¶</a></header><p>
+The relation \(\osbis\) specializes as follows.</p>
+<ol><li id="item-6-1"><p>For \(\Semi = \Bool\), the relation \(\osbis\) is context-labeled bisimilarity,
+the \(\bisim\) of Chapter <a class="xref" href="18-the-labeled-transition-system-and-context-deco.html#top" data-ref="sec:lts-hml">18</a>, taken in the extension
+\(\Obs(\GSLT,\Ob)\).</p></li><li id="item-6-2"><p>For \(\Semi = \mathbb{N}\), \(\osbis\) is counting bisimilarity: related terms
+have, at each label, the same number of derivations into each class.</p></li><li id="item-6-3"><p>For normalized \(\Rnn\), \(\osbis\) is probabilistic bisimilarity in the sense of
+Larsen and Skou [<a class="cite" href="bibliography.html#bib-LarsenSkou91" data-cite="LarsenSkou91">295</a>].</p></li></ol></section>
+<section class="proof"><header>Proof</header><p>(1) Ordinary bisimilarity is an equivalence, and for an equivalence the transfer
+condition says that \(t\) has a \(c\)-successor in a class \(B\) if and only if \(t'\)
+does. By Lemma <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#lemma-23-1" data-ref="os:lem:support">23.1</a> that is
+\(\delta(t)(c)(B) = \delta(t')(c)(B)\) in \(\Bool\). So it is a \(\Bool\)-bisimulation,
+and conversely every \(\Bool\)-bisimulation is a bisimulation. (2) and (3) are
+Definition <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#definition-23-4" data-ref="os:def:bisim">23.4</a> read in \(\mathbb{N}\) and in \([0,1]\). The first is proved here; the other two are the standard definitions.</p></section>
+<section class="thm plain thm-lemma" id="lemma-23-3" data-kind="Lemma" data-num="23.3"><header><span class="thm-kind">Lemma 23.3</span> <span class="thm-name">Weights refine support; {<span class="sc">proved</span>}</span><a class="permalink" href="#lemma-23-3" aria-label="Link to Lemma 23.3">¶</a></header><p>
+If \(\Semi\) is positive, every \(\Semi\)-bisimulation is a \(\Bool\)-bisimulation of the
+underlying unweighted system. Hence \(\osbis\) is contained in \(\bisim\).</p></section>
+<section class="proof"><header>Proof</header><p>If \(t \mathrel{\mathcal{B}} t'\) and \(t \xrightarrow{c} u\) with \(u\) in the class
+\(B\), then \(\delta(t)(c)(B) \neq 0\) by Lemma <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#lemma-23-1" data-ref="os:lem:support">23.1</a>, so
+\(\delta(t')(c)(B) \neq 0\), so \(t'\) has a \(c\)-successor in \(B\).</p></section>
+<h2 id="sec-23-6"><span class="secnum">23.6</span> Step three: the logic</h2>
+<section class="thm plain thm-definition" id="definition-23-5" data-kind="Definition" data-num="23.5"><header><span class="thm-kind">Definition 23.5</span> <span class="thm-name">The generated logic</span><a class="permalink" href="#definition-23-5" aria-label="Link to Definition 23.5">¶</a></header><p>
+The formulae of \(\osL_{\Semi}(\GSLT,\Ob)\) are
+<span class="math-d">\[\varphi \;::=\; \top \;\mid\; \neg\varphi \;\mid\; \varphi \wedge \psi
+  \;\mid\; \osdia{c}\varphi \;\mid\; \osdia{c}_r\,\varphi
+  \qquad (c \in \osLab,\ r \in \Semi).\]</span>
+Satisfaction is defined on \(\osT\), with
+\(\sem{\varphi} = \{\,t : t \sat \varphi\,\}\):
+<span class="math-d">\[\begin{align*}
+  t \sat \osdia{c}\varphi \quad&\Longleftrightarrow\quad
+     \delta(t)(c)(\sem{\varphi}) \neq 0,\\
+  t \sat \osdia{c}_r\,\varphi \quad&\Longleftrightarrow\quad
+     r \sqsubseteq \delta(t)(c)(\sem{\varphi}),
+\end{align*}\]</span>
+and the propositional connectives are Boolean. Write \(t \equiv_{\osL} t'\) when \(t\)
+and \(t'\) satisfy the same formulae.</p></section>
+<p>The modalities compare the weight of a set of successors against a threshold, once
+per label. In the three instances:</p>
+<div class="centered"><div class="tablewrap"><table><thead><tr><th>\(\Semi\)</th><th>modality</th><th>reading</th></tr></thead><tbody><tr><td>\(\Bool\)</td><td>\(\osdia{c}\varphi\)</td><td>in context \(c\), some step leads to \(\varphi\). This
+is \(\HML(\ctx)\) of Chapter <a class="xref" href="18-the-labeled-transition-system-and-context-deco.html#top" data-ref="sec:lts-hml">18</a> [<a class="cite" href="bibliography.html#bib-HennessyMilner1985" data-cite="HennessyMilner1985">121</a>]</td></tr><tr><td>\(\mathbb{N}\)</td><td>\(\osdia{c}_n\,\varphi\)</td><td>in context \(c\), at least \(n\) derivations
+lead to \(\varphi\): the graded modality [<a class="cite" href="bibliography.html#bib-Fine72" data-cite="Fine72">365</a>]</td></tr><tr><td>\(\Rnn\)</td><td>\(\osdia{c}_q\,\varphi\)</td><td>in context \(c\), the rate (normalized: the
+probability) of reaching \(\varphi\) is at least \(q\) [<a class="cite" href="bibliography.html#bib-LarsenSkou91" data-cite="LarsenSkou91">295</a>, <a class="cite" href="bibliography.html#bib-DEP02" data-cite="DEP02">364</a>]</td></tr></tbody></table></div></div>
+<p>By Lemma <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#lemma-23-1" data-ref="os:lem:support">23.1</a>, for positive \(\Semi\) the unthresholded modality
+\(\osdia{c}\varphi\) says that some \(c\)-step leads to \(\varphi\), whatever \(\Semi\) is.</p>
+<h2 id="sec-23-7"><span class="secnum">23.7</span> The adequacy theorem</h2>
+<section class="thm plain thm-theorem" id="theorem-23-1" data-kind="Theorem" data-num="23.1"><header><span class="thm-kind">Theorem 23.1</span> <span class="thm-name">Adequacy; {<span class="sc">proved</span>}</span><a class="permalink" href="#theorem-23-1" aria-label="Link to Theorem 23.1">¶</a></header><p>
+Let \(\Semi\) be a positive semiring and let \(\delta : \osT \to \osM(\osT)^{\osLab}\)
+be any \(\Semi\)-weighted transition system with finite support at each label; in
+particular the one derived from \((\GSLT,\Ob,w)\) under
+Conditions <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#condition-22-1" data-ref="ox:cond:rpo">22.1</a> and <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#condition-23-1" data-ref="os:cond:fin">23.1</a>. Then for all \(t,t' \in \osT\),
+<span class="math-d">\[t \osbis t' \quad\Longleftrightarrow\quad t \equiv_{\osL} t'.\]</span></p></section>
+<section class="proof"><header>Proof</header><p><em>Soundness</em> (\(\Rightarrow\)). We show by induction on \(\varphi\) that
+\(\sem{\varphi}\) is a union of \(\osbis\)-classes. The cases \(\top\), \(\neg\) and
+\(\wedge\) are immediate. For the modalities, let \(t \osbis t'\) and let
+\(A = \sem{\varphi}\), a union of classes by the induction hypothesis. The classes
+inside \(A\) that meet \(\supp\delta(t)(c) \cup \supp\delta(t')(c)\) are finitely many,
+say \(B_1,\dots,B_k\), and
+<span class="math-d">\[\delta(t)(c)(A) = \sum_{j} \delta(t)(c)(B_j)
+                  = \sum_{j} \delta(t')(c)(B_j) = \delta(t')(c)(A)\]</span>
+by Lemma <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#lemma-23-2" data-ref="os:lem:largest">23.2</a>. Both modalities depend on \(t\) only through
+\(\delta(t)(c)(A)\), so \(t\) and \(t'\) agree on them.</p>
+<p><em>Completeness</em> (\(\Leftarrow\)). We show that \(\equiv_{\osL}\) is an
+\(\Semi\)-bisimulation. It is an equivalence. Let \(t \equiv_{\osL} t'\), let \(c\) be a
+label and let \(B\) be an \(\equiv_{\osL}\)-class. Put
+\(U = \supp\delta(t)(c) \cup \supp\delta(t')(c)\), a finite set. If
+\(B \cap U = \varnothing\) both weights are \(0\). Otherwise fix \(b \in B\). For each
+\(u \in U \setminus B\) there is a formula \(\psi_u\) with \(b \sat \psi_u\) and
+\(u \not\sat \psi_u\), replacing a separating formula by its negation if necessary.
+Every element of \(B\) satisfies \(\psi_u\), because \(B\) is the class of \(b\). Let
+<span class="math-d">\[\varphi \;=\; \bigwedge_{u \in U \setminus B} \psi_u ,\]</span>
+a finite conjunction, \(\top\) if \(U \subseteq B\). Then
+\(\sem{\varphi} \cap U = B \cap U\), and therefore
+<span class="math-d">\[\delta(t)(c)(\sem{\varphi}) = \delta(t)(c)(B), \qquad
+  \delta(t')(c)(\sem{\varphi}) = \delta(t')(c)(B).\]</span>
+Write \(r = \delta(t)(c)(B)\) and \(r' = \delta(t')(c)(B)\). Since \(r \sqsubseteq r\) we
+have \(t \sat \osdia{c}_r\,\varphi\), hence \(t' \sat \osdia{c}_r\,\varphi\), that is,
+\(r \sqsubseteq r'\). Symmetrically \(r' \sqsubseteq r\). As \(\Semi\) is positive,
+\(r = r'\).</p></section>
+<p>For \(\Semi = \Bool\) this is the Adequacy theorem of Chapter <a class="xref" href="18-the-labeled-transition-system-and-context-deco.html#top" data-ref="sec:lts-hml">18</a>,
+now with its hypotheses and its proof. For \(\mathbb{N}\) and \(\Rnn\) it is new to
+this book.</p>
+<section class="thm remarkish thm-remark" id="remark-23-2" data-kind="Remark" data-num="23.2"><header><span class="thm-kind">Remark 23.2</span> <span class="thm-name">The theorem is about the coalgebra</span><a class="permalink" href="#remark-23-2" aria-label="Link to Remark 23.2">¶</a></header><p>
+Nothing in the proof refers to contexts, pushouts or the cut.
+Condition <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#condition-22-1" data-ref="ox:cond:rpo">22.1</a> is needed for the transition system to exist and for
+\(\osbis\) to be a congruence [<a class="cite" href="bibliography.html#bib-BIHOL" data-cite="BIHOL">27</a>]. It is not needed for the logic to
+characterize \(\osbis\). A change to the label discipline changes \(\delta\) and
+leaves the proof alone. All the difficulty of a particular language is in the
+derivation of its labels; the passage from labeled system to logic is uniform.</p></section>
+<section class="thm remarkish thm-remark" id="remark-23-3" data-kind="Remark" data-num="23.3"><header><span class="thm-kind">Remark 23.3</span> <span class="thm-name">Negation</span><a class="permalink" href="#remark-23-3" aria-label="Link to Remark 23.3">¶</a></header><p>
+Section <a class="xref" href="21-generating-type-systems-oslf-and-the-hypercube.html#sec-21-2" data-ref="ob:subsec:adequacy">21.2</a> said that adequacy needs negation. That is true
+for \(\Semi = \Bool\): without negation the logic characterizes simulation
+equivalence. It is not true for every collection. For normalized \(\Rnn\) negation
+can be dropped, by the theorem of Desharnais, Edalat and
+Panangaden [<a class="cite" href="bibliography.html#bib-DEP02" data-cite="DEP02">364</a>], whose logic has only \(\top\), \(\wedge\) and the thresholded
+modality. Negation is kept here for every \(\Semi\) because it costs nothing in the
+theorem and the <code>where</code> clause has it. The consequence for
+Remark <a class="xref" href="21-generating-type-systems-oslf-and-the-hypercube.html#remark-21-6" data-ref="ob:rem:tension">21.6</a> is that the pull between adequacy and checkability
+depends on the collection: a user working with distributions can drop negation
+and stay adequate.</p></section>
+<section class="thm remarkish thm-remark" id="remark-23-4" data-kind="Remark" data-num="23.4"><header><span class="thm-kind">Remark 23.4</span> <span class="thm-name">Thresholds</span><a class="permalink" href="#remark-23-4" aria-label="Link to Remark 23.4">¶</a></header><p>
+For \(\Semi = \Rnn\) the grammar has uncountably many formulae. Rational thresholds
+suffice: if \(r < r'\), any rational \(q\) with \(r < q \le r'\) gives a formula
+\(\osdia{c}_q\,\varphi\) satisfied by one term and not the other.</p></section>
+<section class="thm remarkish thm-remark" id="remark-23-5" data-kind="Remark" data-num="23.5"><header><span class="thm-kind">Remark 23.5</span> <span class="thm-name">Infinite branching</span><a class="permalink" href="#remark-23-5" aria-label="Link to Remark 23.5">¶</a></header><p>
+Without Condition <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#condition-23-1" data-ref="os:cond:fin">23.1</a> the proof goes through for \(\Semi = \Bool\) with
+conjunctions over sets of the cardinality of the branching, as for
+Hennessy–Milner logic. For \(\mathbb{N}\) and \(\Rnn\) the sums defining
+\(\delta(t)(c)(A)\) become infinite and \(\Semi\) must be replaced by a completion.
+The theorem has not been checked in that generality. This does not disturb
+Chapter <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#top" data-ref="ch:obsext">22</a>: Theorems <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#theorem-22-1" data-ref="ox:thm:main">22.1</a> and <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#theorem-22-2" data-ref="ox:thm:sep">22.2</a> never pass
+through a Hennessy–Milner argument (Remark <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#remark-22-9" data-ref="ox:rem:buys">22.9</a>), so the
+full-observation end of the family holds for replication as it did before. What
+needs the finiteness condition is the general statement, for an arbitrary \(\Ob\)
+and an arbitrary positive \(\Semi\).</p></section>
+<h2 id="sec-23-8"><span class="secnum">23.8</span> Step four: spatial connectives as abbreviations</h2>
+<section class="thm plain thm-definition" id="definition-23-6" data-kind="Definition" data-num="23.6"><header><span class="thm-kind">Definition 23.6</span> <span class="thm-name">Structural connectives</span><a class="permalink" href="#definition-23-6" aria-label="Link to Definition 23.6">¶</a></header><p>
+For an \(n\)-ary \(C \in \Ob\) and formulae \(\varphi_1,\dots,\varphi_n\), define
+<span class="math-d">\[C(\varphi_1,\dots,\varphi_n) \;:=\;
+  \osdia{\osask_C}\,\bigwedge_{i=1}^{n} \osdia{\osget_{C,i}}\,\varphi_i ,\]</span>
+with the empty conjunction read as \(\top\) when \(n = 0\).</p></section>
+<section class="thm plain thm-proposition" id="proposition-23-2" data-kind="Proposition" data-num="23.2"><header><span class="thm-kind">Proposition 23.2</span> <span class="thm-name">Desugaring; {<span class="sc">proved</span>} from
+Lemma <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#lemma-22-1" data-ref="ox:lem:exposure">22.1</a></span><a class="permalink" href="#proposition-23-2" aria-label="Link to Proposition 23.2">¶</a></header><p>
+Let \(\Semi\) be positive. For every \(t \in \osT\),
+<span class="math-d">\[t \sat C(\varphi_1,\dots,\varphi_n)
+  \quad\Longleftrightarrow\quad
+  t =_{\eqs} C(t_1,\dots,t_n) \ \text{with}\ t_i \sat \varphi_i \ \text{for each}\ i .\]</span></p></section>
+<section class="proof"><header>Proof</header><p>By Lemma <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#lemma-23-1" data-ref="os:lem:support">23.1</a>, \(t \sat \osdia{\osask_C}\psi\) if and only if
+\(t \xrightarrow{\osask_C} u\) for some \(u \sat \psi\). By the Exposure Lemma
+(Lemma <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#lemma-22-1" data-ref="ox:lem:exposure">22.1</a>) the \(\osask_C\)-successors of \(t\) are the terms
+\(\args_C(\vec t\,)\) with \(t =_{\eqs} C(\vec t\,)\), and each has a single
+\(\osget_{C,i}\)-successor, \(t_i\). So for such a \(u\),
+\(u \sat \osdia{\osget_{C,i}}\varphi_i\) if and only if \(t_i \sat \varphi_i\).</p></section>
+<p>The right-hand side is the satisfaction clause the structural layer of
+Chapter <a class="xref" href="21-generating-type-systems-oslf-and-the-hypercube.html#top" data-ref="ch:hypercube">21</a> takes as a definition
+(§<a class="xref" href="21-generating-type-systems-oslf-and-the-hypercube.html#sec-21-5" data-ref="ob:subsec:structural">21.5</a>). So the abbreviation is the connective. When \(C\) is the
+cut and \(\eqs\) makes it associative and commutative with a unit,
+\(\Cut(\varphi,\psi)\) is the separating conjunction of the spatial
+logics [<a class="cite" href="bibliography.html#bib-CairesCardelli" data-cite="CairesCardelli">44</a>]: the existential over decompositions has become an
+existential over \(\osask_{\Cut}\)-transitions. For \(\rhoc\), taking \(C\) to be quotation
+gives the name predicate of namespace logic [<a class="cite" href="bibliography.html#bib-NamespaceLogic" data-cite="NamespaceLogic">39</a>].</p>
+<section class="thm plain thm-corollary" id="corollary-23-1" data-kind="Corollary" data-num="23.1"><header><span class="thm-kind">Corollary 23.1</span> <span class="thm-name">Adequacy with spatial connectives; {<span class="sc">proved</span>} given the
+above</span><a class="permalink" href="#corollary-23-1" aria-label="Link to Corollary 23.1">¶</a></header><p>
+Under Conditions <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#condition-22-1" data-ref="ox:cond:rpo">22.1</a> and <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#condition-23-1" data-ref="os:cond:fin">23.1</a> for \(\Obs(\GSLT,\Ob)\), the
+logic with primitive structural connectives \(C(\vec\varphi\,)\) for \(C \in \Ob\),
+interpreted by the clause of Proposition <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#proposition-23-2" data-ref="os:prop:desugar">23.2</a>, together with the
+modalities of Definition <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#definition-23-5" data-ref="os:def:logic">23.5</a>, has logical equivalence \(\osbis\) on
+\(\osT\).</p></section>
+<section class="proof"><header>Proof</header><p>Its formulae are formulae of \(\osL_{\Semi}(\GSLT,\Ob)\) up to the abbreviation, with
+the same satisfaction relation by Proposition <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#proposition-23-2" data-ref="os:prop:desugar">23.2</a>, and it
+contains all of \(\osL_{\Semi}(\GSLT,\Ob)\).</p></section>
+<h3 id="sec-23-8-1"><span class="secnum">23.8.1</span> The target moves with the observation signature</h3>
+<p>The corollary is a statement about bisimilarity in \(\Obs(\GSLT,\Ob)\), and that
+relation depends on \(\Ob\). This is the index of §<a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#sec-22-11" data-ref="ox:sec:settles">22.11</a>, now attached
+to a theorem.</p>
+<section class="thm plain thm-corollary" id="corollary-23-2" data-kind="Corollary" data-num="23.2"><header><span class="thm-kind">Corollary 23.2</span> <span class="thm-name">The two endpoints</span><a class="permalink" href="#corollary-23-2" aria-label="Link to Corollary 23.2">¶</a></header><p>
+Let \(\Semi\) be positive, with the trivial decoration on administrative rules.</p>
+<ol><li id="item-11-1"><p>({<span class="sc">proved</span>}) For \(\Ob = \varnothing\) there are no structural connectives,
+the logic is the context-indexed modal logic of \(\GSLT\), and it characterizes
+\(\osbis\) on \(\GSLT\) itself.</p></li><li id="item-11-2"><p>({<span class="sc">inherited</span>}) For \(\Ob = \Sigma\) with \(\Sigma\) first-order and \(\eqs\)
+admissible (Definition <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#definition-22-2" data-ref="ox:def:adm">22.2</a>), two closed terms of \(\Sigma\) satisfy the
+same formulae if and only if they are equal modulo \(\eqs\).</p></li></ol></section>
+<section class="proof"><header>Proof</header><p>(1) is Theorem <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#theorem-23-1" data-ref="os:thm:adequacy">23.1</a>. For (2): \(\osT\) is taken modulo \(=_{\eqs}\), so
+terms equal modulo \(\eqs\) are the same state and are \(\Semi\)-bisimilar. Conversely,
+by Lemma <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#lemma-23-3" data-ref="os:lem:refine">23.3</a> \(\osbis\) is contained in \(\bisim_{\GSLT^{+}}\), which by
+the Reconstruction Theorem (Theorem <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#theorem-22-1" data-ref="ox:thm:main">22.1</a>) is \(=_{\eqs}\) on closed
+\(\Sigma\)-terms. Now apply Theorem <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#theorem-23-1" data-ref="os:thm:adequacy">23.1</a>.</p></section>
+<p>Between the endpoints, enlarging \(\Ob\) refines the equivalence
+(Proposition <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#proposition-22-4" data-ref="ox:prop:mono">22.4</a>). A user who wants the full spatial vocabulary gets
+a logic adequate for the equational theory, the finest relation a spatial logic
+can respect. A user who wants adequacy for behavior alone takes
+\(\Ob = \varnothing\) and has no spatial connectives. The useful settings are the
+intermediate ones, where \(\Ob\) lists what an observer is entitled to open.</p>
+<section class="thm remarkish thm-remark" id="remark-23-6" data-kind="Remark" data-num="23.6"><header><span class="thm-kind">Remark 23.6</span> <span class="thm-name">Too fine, relative to whom</span><a class="permalink" href="#remark-23-6" aria-label="Link to Remark 23.6">¶</a></header><p>
+The same index answers a question about labels. In a higher-order calculus a
+minimal enabling context carries a process: for \(\rhoc\)  the labels have the shape
+\(-\Par\mathrm{in}(n,\lambda x.q)\). Labels are contexts and are compared modulo
+\(\eqs\), so two labels whose payloads are bisimilar and not equal are different
+labels. Against an observer who cannot open the payload that looks too fine. It is
+not a defect of the comparison. Whether a difference between two payloads is
+observable is itself a question about probes. An observer holding \(\Ask_C\) for the
+constructors of the payload can tell the two payloads apart by interaction, and
+for that observer the two labels are different experiments. An observer holding
+none cannot, and for that observer the distinction is finer than anything it can
+detect. So “too fine” is a statement about \(\Ob\), not about how labels are
+compared, and Proposition <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#proposition-22-4" data-ref="ox:prop:mono">22.4</a> is where it is measured.</p></section>
+<section class="thm remarkish thm-remark" id="remark-23-7" data-kind="Remark" data-num="23.7"><header><span class="thm-kind">Remark 23.7</span> <span class="thm-name">On Conjecture <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#conjecture-22-1" data-ref="ox:conj:partial">22.1</a></span><a class="permalink" href="#remark-23-7" aria-label="Link to Remark 23.7">¶</a></header><p>
+Conjecture <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#conjecture-22-1" data-ref="ox:conj:partial">22.1</a> asked whether \(\bisim_{\Obs(\GSLT,\Ob)}\) is
+logical equivalence in the fragment whose structural connectives are those of
+\(\Ob\). Corollary <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#corollary-23-1" data-ref="os:cor:sbl">23.1</a> gives a positive answer for one reading of
+“fragment”: the logic that has the structural connectives of \(\Ob\) <em>and</em>
+the modalities of the extension, under Condition <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#condition-23-1" data-ref="os:cond:fin">23.1</a>. The obstacles
+listed after the conjecture do not arise, because the argument does not relativize
+the Reconstruction Theorem; it goes through the coalgebra. What remains open is
+the stricter reading, in which the only modalities are those of the base theory
+\(\GSLT\), and the case where Condition <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#condition-23-1" data-ref="os:cond:fin">23.1</a> fails.</p></section>
+<section class="thm remarkish thm-remark" id="remark-23-8" data-kind="Remark" data-num="23.8"><header><span class="thm-kind">Remark 23.8</span> <span class="thm-name">Counted and weighted structure</span><a class="permalink" href="#remark-23-8" aria-label="Link to Remark 23.8">¶</a></header><p>
+The thresholded form \(\osdia{\osask_C}_r\) is a formula of the logic too. For
+\(\Semi = \mathbb{N}\) and \(C\) the cut,
+\(\osdia{\osask_{\Cut}}_k\bigl(\osdia{\osget_{\Cut,1}}\varphi \wedge
+\osdia{\osget_{\Cut,2}}\psi\bigr)\) says that there are at least \(k\) ways of
+splitting the term into a part satisfying \(\varphi\) and a part satisfying \(\psi\).
+Graded spatial connectives therefore come with the construction. They have not
+been studied.</p></section>
+<h2 id="sec-23-9"><span class="secnum">23.9</span> The algorithm, assembled</h2>
+<div class="centered"><div class="frame"><p><strong>Input.</strong> A theory \(\GSLT = (\Sigma,\eqs,R)\) with cut \(\Cut\); an observation
+signature \(\Ob \subseteq \Sigma\); a positive semiring
+\(\Semi \in \{\Bool,\mathbb{N},\Rnn\}\); for \(\Rnn\), a weight decoration and a choice
+of whether to normalize.</p>
+<p>
+<strong>Step 1.</strong> Form \(\Obs(\GSLT,\Ob)\): for each \(C \in \Ob\) add \(\args_C\), the
+probes and the three administrative rules.</p>
+<p>
+<strong>Step 2.</strong> For each rule and each proper subterm position of its left-hand
+side, record the context that completes that subterm to the left-hand side. These
+are the label schemata. The transition function \(\delta\) sums decoration weights
+over derivations.</p>
+<p>
+<strong>Step 3.</strong> Emit the grammar: \(\top\), \(\neg\), \(\wedge\), and for each label
+schema the modalities \(\osdia{c}\) and \(\osdia{c}_r\) with \(r \in \Semi\).</p>
+<p>
+<strong>Step 4.</strong> For each \(C \in \Ob\) emit the abbreviation
+\(C(\vec\varphi\,) := \osdia{\osask_C}\bigwedge_i \osdia{\osget_{C,i}}\varphi_i\).</p>
+<p>
+<strong>Output.</strong> The logic \(\osL_{\Semi}(\GSLT,\Ob)\), with logical equivalence
+\(\osbis\) on \(\Obs(\GSLT,\Ob)\).</p></div></div>
+<section class="thm plain thm-example" id="example-23-1" data-kind="Example" data-num="23.1"><header><span class="thm-kind">Example 23.1</span> <span class="thm-name">The \(\rhoc\)  calculus</span><a class="permalink" href="#example-23-1" aria-label="Link to Example 23.1">¶</a></header><p>
+Take \(\rhoc\)  at arity one, with cut \(\Par\) and the communication rule
+\(\mathsf{out}(n,p) \Par \mathsf{in}(n,\lambda x.q) \rewrite q[\quo{p}/x]\). Let
+\(\Ob = \{\nil, \Par, \mathsf{out}, @, *\}\); input binds and is outside the
+first-order fragment (Remark <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#remark-22-8" data-ref="ox:rem:binding">22.8</a>).</p>
+<ul><li><p><em>Behavioral.</em> The term \(\mathsf{out}(n,p)\) has, for each \(q\), the label
+\(c_q = (-) \Par \mathsf{in}(n,\lambda x.q)\) and the single derivation to
+\(q[\quo{p}/x]\). The formula \(\osdia{c_q}\varphi\) says: offered that receiver, the
+term can step to a \(\varphi\).</p></li><li><p><em>Spatial.</em> \(\mathsf{out}(@\varphi,\psi)\) unfolds to
+\(\osdia{\osask_{\mathsf{out}}}\bigl(\osdia{\osget_{\mathsf{out},1}}
+\osdia{\osask_@}\osdia{\osget_{@,1}}\varphi \wedge
+\osdia{\osget_{\mathsf{out},2}}\psi\bigr)\): a send, on a name quoting a \(\varphi\),
+of a \(\psi\).</p></li><li><p><em>Counted.</em> With \(\Semi = \mathbb{N}\), the term
+\(\mathsf{out}(n,p) \Par \mathsf{out}(n,p)\) has two derivations at \(c_q\) with the
+same target, so it satisfies \(\osdia{c_q}_2\top\). With \(\Semi = \Bool\) the two are
+one.</p></li></ul></section>
+<section class="thm remarkish thm-remark" id="remark-23-9" data-kind="Remark" data-num="23.9"><header><span class="thm-kind">Remark 23.9</span> <span class="thm-name">Checking a formula</span><a class="permalink" href="#remark-23-9" aria-label="Link to Remark 23.9">¶</a></header><p>
+When the derivations of a term at a label can be enumerated, satisfaction of a
+single formula is decidable by recursion on the formula, since each modality
+inspects finitely many successors. This does not decide \(\osbis\), which quantifies
+over all formulae. It also says nothing about extensions of the logic with fixed
+points (Chapter <a class="xref" href="20-scopes-and-the-fixed-points-that-generate-them.html#top" data-ref="ch:scope">20</a>) or with quantification over labels.</p></section>
+<h2 id="sec-23-10"><span class="secnum">23.10</span> The other members of the family</h2>
+<h5 id="p-15">Native Type Theory.</h5>
+<p>Native Type Theory embeds a theory in its topos of
+presheaves and uses the internal language as a logic and a type
+theory [<a class="cite" href="bibliography.html#bib-NT" data-cite="NT">362</a>]. The construction of this chapter is what remains when four
+choices are made. Presheaves are evaluated at the terminal object, so a predicate
+is a set of closed terms. The graph of rewrites is replaced by the derived
+context-labeled system, so there is one modality per label. The edges are counted
+or weighted, and that is the one place the collection appears. Structural types
+are obtained by observing the administrative transitions, and
+Proposition <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#proposition-23-2" data-ref="os:prop:desugar">23.2</a> says the result is the same set as the image of
+the constructor. What is lost is everything that needs the other stages of the
+topos: open terms, dependent sums and products, quantification over predicates.
+What is gained is the theorem. Chapter <a class="xref" href="19-what-goes-into-a-logic.html#top" data-ref="sec:oslf-inputs">19</a> anticipated a
+manufacture that passes through an internal language; the one given here does
+not, and the internal-language route remains unwritten in this book.</p>
+<h5 id="p-16">The Hypercube.</h5>
+<p>The Hypercube generates, for each rewrite and each
+subterm occurrence of its left-hand side, the context that completes the
+occurrence to the left-hand side, and a modality indexed by that context
+(§<a class="xref" href="21-generating-type-systems-oslf-and-the-hypercube.html#sec-21-4" data-ref="ob:subsec:modal">21.4</a>).</p>
+<section class="thm plain thm-proposition" id="proposition-23-3" data-kind="Proposition" data-num="23.3"><header><span class="thm-kind">Proposition 23.3</span> <span class="thm-name">Labels are instantiated redex positions; {<span class="sc">sketch</span>}</span><a class="permalink" href="#proposition-23-3" aria-label="Link to Proposition 23.3">¶</a></header><p>
+Let \(\GSLT\) be first-order and satisfy the redex-enumeration hypotheses
+of [<a class="cite" href="bibliography.html#bib-BIHOL" data-cite="BIHOL">27</a>]. Then every label of a closed term is, up to \(=_{\eqs}\), a closed
+instance of a Hypercube context.</p></section>
+<section class="proof"><header>Proof</header><p>A minimal enabling context for \(t\) arises from an overlap of \(t\) with the left-hand
+side of a rule: \(t\) supplies an instance of a subterm and the context supplies the
+remaining part of the left-hand side, with its free variables instantiated. A
+context supplying more than this is not minimal. The enumeration of such overlaps
+has not been checked against the Hypercube’s definition of redex position clause
+by clause.</p></section>
+<p>So the Hypercube indexes modalities by label <em>schemata</em>, and the logic here
+indexes them by the closed instances. It follows, given the proposition and
+assuming each label determines at most one successor, that the set of terms
+inhabiting a Hypercube modal type is closed under \(\osbis\) whenever its component
+types are definable in \(\osL_{\Semi}(\GSLT,\Ob)\): the set is an intersection of
+sets of the form \(\sem{\osdia{c}B}\), each closed by the soundness half of
+Theorem <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#theorem-23-1" data-ref="os:thm:adequacy">23.1</a>. The intersection is in general infinite, so a
+Hypercube modal type is a property the logic respects without being a formula of
+it. Remark <a class="xref" href="21-generating-type-systems-oslf-and-the-hypercube.html#remark-21-1" data-ref="ob:rem:no-adequacy">21.1</a> stands: the type system is not adequate. What
+this adds is that its modal types do not cut across the equivalence the adequate
+logic characterizes.</p>
+<h5 id="p-17">Dials.</h5>
+<p>Section <a class="xref" href="21-generating-type-systems-oslf-and-the-hypercube.html#sec-21-9" data-ref="ob:subsec:dials">21.9</a> gave three dials for the typing
+member: the language fragment, the connective fragment and the cube vertex. The
+adequate member has two of its own, \(\Ob\) and \(\Semi\). They are of a different
+kind. The three dials trade expressivity for checkability inside one logic. \(\Ob\)
+and \(\Semi\) change which equivalence the logic is adequate for.</p>
+<h5 id="p-18">The valued reading.</h5>
+<p>Here the collection is the <em>branching type</em>:
+satisfaction is two-valued and the propositional connectives are Boolean for every
+\(\Semi\). In the realizability reading of [<a class="cite" href="bibliography.html#bib-Zeus" data-cite="Zeus">38</a>] the collection also supplies
+the propositional connectives, so that for multisets and distributions a formula
+denotes a weight on terms. The two readings agree for sets. For the others the
+valued semantics is easy to write down, and its adequacy is {<span class="sc">open</span>}.</p>
+<h2 id="sec-23-11"><span class="secnum">23.11</span> Transport along morphisms</h2>
+<section class="thm plain thm-definition" id="definition-23-7" data-kind="Definition" data-num="23.7"><header><span class="thm-kind">Definition 23.7</span> <span class="thm-name">Strict morphism</span><a class="permalink" href="#definition-23-7" aria-label="Link to Definition 23.7">¶</a></header><p>
+Let \(\delta_X : X \to \osM(X)^{\osLab_X}\) and \(\delta_Y : Y \to \osM(Y)^{\osLab_Y}\)
+be \(\Semi\)-weighted transition systems. A <em>strict morphism</em> is a pair
+\((F,\Phi)\) of functions \(F : X \to Y\) and \(\Phi : \osLab_X \to \osLab_Y\) such that
+\(\delta_Y(F t)(\Phi c)(A) = \delta_X(t)(c)(F^{-1}A)\) for all \(t\), \(c\) and
+\(A \subseteq Y\).</p></section>
+<p>This is the pair \((F,\Phi)\) of Remark <a class="xref" href="11-the-category-of-gslts.html#remark-11-1" data-ref="ob:rem:pair">11.1</a>, a map on terms together
+with a map on contexts, in the case where the square commutes exactly. Translate
+formulae by \(\Phi^*(\osdia{c}_r\,\varphi) = \osdia{\Phi c}_r\,\Phi^*\varphi\),
+similarly for \(\osdia{c}\), and homomorphically on the propositional connectives.</p>
+<section class="thm plain thm-proposition" id="proposition-23-4" data-kind="Proposition" data-num="23.4"><header><span class="thm-kind">Proposition 23.4</span> <span class="thm-name">Transport; {<span class="sc">proved</span>}</span><a class="permalink" href="#proposition-23-4" aria-label="Link to Proposition 23.4">¶</a></header><p>
+For a strict morphism \((F,\Phi)\), every \(t \in X\) and every formula \(\varphi\) over
+\(\osLab_X\): \(t \sat \varphi\) if and only if \(F t \sat \Phi^*\varphi\).</p></section>
+<section class="proof"><header>Proof</header><p>By induction on \(\varphi\) we show \(F^{-1}\sem{\Phi^*\varphi} = \sem{\varphi}\). For
+the modal case,
+<span class="math-d">\[\delta_Y(F t)(\Phi c)\bigl(\sem{\Phi^*\varphi}\bigr)
+  = \delta_X(t)(c)\bigl(F^{-1}\sem{\Phi^*\varphi}\bigr)
+  = \delta_X(t)(c)\bigl(\sem{\varphi}\bigr),\]</span>
+the first equality by strictness, the second by the induction hypothesis.</p></section>
+<p>The morphisms of most interest, encodings such as that of the \(\pi\)-calculus into
+\(\rhoc\), satisfy the square only up to bisimilarity and only weakly. Extending the
+proposition to them is {<span class="sc">open</span>}.</p>
+<h2 id="sec-23-12"><span class="secnum">23.12</span> What is proved, what is inherited, what is open</h2>
+<div class="centered"><div class="tablewrap"><table><thead><tr><th>Result</th><th>Status</th><th>Depends on</th></tr></thead><tbody><tr><td>Lemmas <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#lemma-23-1" data-ref="os:lem:support">23.1</a>, <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#lemma-23-2" data-ref="os:lem:largest">23.2</a>, <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#lemma-23-3" data-ref="os:lem:refine">23.3</a></td><td>{<span class="sc">proved</span>}</td><td>positivity of \(\Semi\)</td></tr><tr><td>Proposition <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#proposition-23-1" data-ref="os:prop:instances">23.1</a> (three instances)</td><td>{<span class="sc">proved</span>} / standard</td><td>—</td></tr><tr><td>Theorem <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#theorem-23-1" data-ref="os:thm:adequacy">23.1</a> (adequacy)</td><td>{<span class="sc">proved</span>}</td><td>positivity; finite support</td></tr><tr><td>Proposition <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#proposition-23-2" data-ref="os:prop:desugar">23.2</a> (desugaring)</td><td>{<span class="sc">proved</span>}</td><td>Lemma <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#lemma-22-1" data-ref="ox:lem:exposure">22.1</a></td></tr><tr><td>Corollary <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#corollary-23-1" data-ref="os:cor:sbl">23.1</a> (adequacy with spatial connectives)</td><td>{<span class="sc">proved</span>}</td><td>Conditions <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#condition-22-1" data-ref="ox:cond:rpo">22.1</a>, <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#condition-23-1" data-ref="os:cond:fin">23.1</a></td></tr><tr><td>Corollary <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#corollary-23-2" data-ref="os:cor:endpoints">23.2</a>(2) (full observation gives \(=_{\eqs}\))</td><td>{<span class="sc">inherited</span>}</td><td>Theorem <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#theorem-22-1" data-ref="ox:thm:main">22.1</a></td></tr><tr><td>Proposition <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#proposition-23-3" data-ref="os:prop:labels">23.3</a> (labels are redex positions)</td><td>{<span class="sc">sketch</span>}</td><td>redex enumeration in [<a class="cite" href="bibliography.html#bib-BIHOL" data-cite="BIHOL">27</a>]</td></tr><tr><td>Proposition <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#proposition-23-4" data-ref="os:prop:transport">23.4</a> (transport)</td><td>{<span class="sc">proved</span>}</td><td>strictness</td></tr></tbody></table></div></div>
+<p>Four restrictions hold throughout. Bisimilarity is <em>strong</em>. Structural
+observation is restricted to <em>first-order</em> constructors
+(Remark <a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#remark-22-8" data-ref="ox:rem:binding">22.8</a>). Branching is finite per label. And the collection is
+one of three.</p>
+<p>The open items, in the order in which they limit the rest of this book:</p>
+<ol><li id="item-21-1"><p><strong>Binding.</strong> Extend the observer extension, and with it
+§<a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#sec-23-8" data-ref="os:sec:sugar">23.8</a>, to constructors that bind. For \(\rhoc\)  this is the input
+prefix, so the spatial vocabulary of Example <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#example-23-1" data-ref="os:ex:rho">23.1</a> stops short of it.</p></li><li id="item-21-2"><p><strong>Derivations modulo equations.</strong> Condition <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#condition-23-1" data-ref="os:cond:fin">23.1</a> asks that
+the number of derivations be well defined on \(=_{\eqs}\)-classes. A definition of
+derivation for which this is a theorem for admissible \(\eqs\) would turn an
+assumption into a construction for \(\mathbb{N}\) and \(\Rnn\).</p></li><li id="item-21-3"><p><strong>Weak bisimilarity.</strong> For \(\Bool\) this is routine once weak congruence
+is available. For \(\mathbb{N}\) and \(\Rnn\) it requires deciding how weights compose
+along silent steps, which is where the multiplication of \(\Semi\) enters.</p></li><li id="item-21-4"><p><strong>The valued semantics</strong> of §<a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#sec-23-10" data-ref="os:sec:compare">23.10</a>.</p></li><li id="item-21-5"><p><strong>Infinite branching and other collections</strong>
+(Remark <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#remark-23-5" data-ref="os:rem:infinitary">23.5</a>).</p></li><li id="item-21-6"><p><strong>Capability-safe observation</strong>: the statement that the logic available
+to an observer is the one generated by the probes it holds
+(§<a class="xref" href="22-instruments-making-structure-visible-to-bisimu.html#sec-22-10" data-ref="ox:sec:security">22.10</a>).</p></li></ol>
+<h2 id="sec-23-13"><span class="secnum">23.13</span> What this discharges</h2>
+<p>Three earlier statements can now be read without their reservations.</p>
+<p>The Adequacy theorem of Chapter <a class="xref" href="18-the-labeled-transition-system-and-context-deco.html#top" data-ref="sec:lts-hml">18</a> is
+Theorem <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#theorem-23-1" data-ref="os:thm:adequacy">23.1</a> at \(\Semi = \Bool\) and \(\Ob = \varnothing\), and
+Remark <a class="xref" href="18-the-labeled-transition-system-and-context-deco.html#remark-18-4" data-ref="lts:rem:modalonly">18.4</a>’s warning about the structural layer is answered by
+Corollary <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#corollary-23-1" data-ref="os:cor:sbl">23.1</a>: with the structural connectives of \(\Ob\) included, the
+logic is adequate for bisimilarity in \(\Obs(\GSLT,\Ob)\).</p>
+<p>The second missing item of Chapter <a class="xref" href="19-what-goes-into-a-logic.html#top" data-ref="sec:oslf-inputs">19</a>, the manufacture, is the
+four steps above. The first missing item, a metric, is not supplied here. The
+thresholded modalities for \(\Rnn\) are the natural place to look for one, and that
+is not pursued.</p>
+<p>The arguments that depended on the logic being manufactured, the one in
+Chapter <a class="xref" href="79-any-future-metaphysics.html#top" data-ref="ch:kant">79</a> among them, now depend on a construction this book
+exhibits, under the two conditions and four restrictions listed above. Where one
+of those arguments needs a binder opened, or a weak equivalence, or a term with
+replication under a collection other than sets, it is still ahead of what has been
+proved.</p>
+<nav class="pager"><a class="prev" href="22-instruments-making-structure-visible-to-bisimu.html"><span>Previous</span>Instruments: Making Structure Visible to Bisimulation</a><a class="next" href="24-the-store-is-the-denotation.html"><span>Next</span>The Store Is the Denotation</a></nav>
+</main>
+<aside class="margin" id="margin" aria-live="polite"></aside>
+</div>
+<button class="railtoggle" id="railtoggle" aria-expanded="false">Contents</button>
+
+</body>
+</html>

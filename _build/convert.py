@@ -128,7 +128,7 @@ TEXT_MACROS = {}          # name -> (nargs, body); expanded in the source, not b
 # a macro whose body does any of these is a DOCUMENT macro, not a maths macro.
 # handing \chSci to KaTeX renders "Chapter \refch:sci\xspace" instead of a link.
 TEXT_TRIGGERS = ("\\ref", "\\cite", "\\pageref", "\\xspace", "\\footnote",
-                 "\\index", "\\autoref", "\\eqref")
+                 "\\index", "\\autoref", "\\eqref", "\\textsc")
 
 ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI",
          "XII", "XIII", "XIV", "XV"]
@@ -139,10 +139,11 @@ THEOREMS = {
     "conjecture": "Conjecture", "condition": "Condition", "requirement": "Requirement",
     "nonexample": "Non-example", "lemma": "Lemma", "corollary": "Corollary",
     "observation": "Observation", "principle": "Principle", "question": "Question",
+    "transfer": "Transfer",
 }
 PLAIN_STYLE = {"definition", "theorem", "proposition", "lemma", "corollary",
                "principle", "construction", "conjecture", "condition",
-               "requirement", "example", "nonexample", "question"}
+               "requirement", "example", "nonexample", "question", "transfer"}
 
 LISTLIKE = ["itemize", "enumerate", "description"]
 
@@ -647,7 +648,7 @@ def convert_body(t, ctx):
                 continue
 
             if env in LISTLIKE:
-                out.append(convert_list(body, env, ctx))
+                out.append(convert_list(body, env, ctx, opt))
                 continue
 
             if env in ("figure", "figure*", "table", "table*"):
@@ -699,7 +700,64 @@ def convert_body(t, ctx):
     return "\n".join(out)
 
 
-def convert_list(body, env, ctx):
+def _roman(n):
+    out = ""
+    for v, r in ((1000, "m"), (900, "cm"), (500, "d"), (400, "cd"), (100, "c"), (90, "xc"),
+                 (50, "l"), (40, "xl"), (10, "x"), (9, "ix"), (5, "v"), (4, "iv"), (1, "i")):
+        while n >= v:
+            out += r; n -= v
+    return out
+
+
+_COUNTERS = {"arabic": ("decimal", str), "roman": ("lower-roman", _roman),
+             "Roman": ("upper-roman", lambda n: _roman(n).upper()),
+             "alph": ("lower-alpha", lambda n: chr(96 + n)),
+             "Alph": ("upper-alpha", lambda n: chr(64 + n))}
+_CTR = re.compile(r"\\(arabic|roman|Roman|alph|Alph)\*")
+
+
+def list_label_spec(opt):
+    """Read enumitem's label= and ref= from an enumerate's optional argument.
+    Returns (css_counter_style, prefix, suffix, fmt), or None for plain numbering;
+    fmt(n) is the text a \ref to item n should show."""
+    def val(key):
+        m = re.search(r"(?<![a-z])" + key + r"\s*=\s*", opt)
+        if not m:
+            return None
+        k = m.end()
+        d = 0
+        j = k
+        while j < len(opt) and not (opt[j] == "," and d == 0):
+            d += opt[j] == "{"; d -= opt[j] == "}"; j += 1
+        return opt[k:j]
+    def plain(x):
+        x = re.sub(r"\\(textbf|textup|textit|emph|textrm|textsc|bfseries|itshape|upshape)\b", "", x)
+        return x.replace("{", "").replace("}", "").strip()
+    lab = val("label")
+    if not lab:
+        return None
+    lab = plain(lab)
+    m = _CTR.search(lab)
+    if not m:
+        return None
+    style, f = _COUNTERS[m.group(1)]
+    pre, suf = lab[:m.start()], lab[m.end():]
+    if style == "decimal" and pre == "" and suf == ".":
+        return None
+    ref = val("ref")
+    if ref:
+        ref = plain(ref)
+        rm = _CTR.search(ref)
+        rf = _COUNTERS[rm.group(1)][1] if rm else f
+        rpre, rsuf = (ref[:rm.start()], ref[rm.end():]) if rm else (ref, "")
+        fmt = lambda n: rpre + rf(n) + rsuf
+    else:
+        fmt = lambda n: pre + f(n) + suf.rstrip(".")
+    return style, pre, suf, fmt
+
+
+def convert_list(body, env, ctx, opt=None):
+    spec = list_label_spec(opt) if (opt and env == "enumerate") else None
     body = re.sub(r"^\s*\[[^\]]*\]", "", body)
     items = re.split(r"\\item\b", body)
     lead = items[0]
@@ -718,12 +776,17 @@ def convert_list(body, env, ctx):
         if env == "enumerate":
             anc = "item-%d-%d" % (ctx["anchor_seq"], n_)
             for m in re.finditer(r"\\label\{([^}]*)\}", it[:400]):
-                register_label(ctx, m.group(1).strip(), str(n_), "Item", "", anc)
+                register_label(ctx, m.group(1).strip(),
+                               spec[3](n_) if spec else str(n_), "Item", "", anc)
             rows.append('<li id="%s">%s</li>' % (anc, convert_body(it[nx:], ctx)))
         else:
             rows.append("<li>%s</li>" % convert_body(it[nx:], ctx))
     ctx["anchor_seq"] += 1
     pre = convert_body(lead, ctx) if lead.strip() else ""
+    if spec:
+        esc = lambda x: x.replace("&", "&amp;").replace('"', "&quot;").replace("'", "")
+        return pre + '<ol class="lbl lbl-%s" style="--pre:\'%s\';--suf:\'%s\'">%s</ol>' % (
+            spec[0], esc(spec[1]), esc(spec[2]), "".join(rows))
     return pre + "<%s>%s</%s>" % (tag, "".join(rows), tag)
 
 
@@ -883,9 +946,30 @@ def expand_text_macros(t):
     return t
 
 
+def framed_minipages(t):
+    """\fbox{\begin{minipage}{w} ... \end{minipage}} is how the print edition draws a boxed
+    panel; on the web it becomes a frame, and the width argument is dropped."""
+    key = "\\fbox{"
+    out = []
+    i = 0
+    while True:
+        j = t.find(key, i)
+        if j < 0:
+            break
+        inner, nx = take_group(t, j + len(key) - 1)
+        m = re.match(r"\s*\\begin\{minipage\}(?:\[[^\]]*\])?\{[^}]*\}(.*)\\end\{minipage\}\s*$", inner, re.S)
+        if not m:
+            out.append(t[i:j + len(key)]); i = j + len(key)
+            continue
+        out.append(t[i:j]); out.append("\\begin{mdframed}" + m.group(1) + "\\end{mdframed}")
+        i = nx
+    out.append(t[i:])
+    return "".join(out)
+
+
 def convert_file(path, chapnum, url, is_front=False):
     raw = open(os.path.join(ROOT, path)).read()
-    t = unwrap_boxes(expand_text_macros(strip_comments(raw)))
+    t = unwrap_boxes(framed_minipages(expand_text_macros(strip_comments(raw))))
     ctx = new_ctx(chapnum, url)
 
     m = re.search(r"\\chapter\*?\s*\{", t)
@@ -954,6 +1038,8 @@ def parse_macros():
                                    "\\begin", "\\headrulewidth", "\\centering"]):
             continue
         if any(x in body for x in TEXT_TRIGGERS):
+            # font-shape switches mean nothing on the web; drop them from text macros
+            body = re.sub(r"\\(upshape|normalfont)\b\s*", "", body)
             TEXT_MACROS[name] = (nargs, body)
             continue
         macros["\\" + name] = body

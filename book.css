@@ -164,6 +164,16 @@ body.readpage{background:var(--vellum)}
   font-size:.85em}
 .text ul,.text ol{max-width:34rem;padding-left:1.4rem}
 .text li{margin:0 0 .5em}
+/* enumerate lists whose print labels are not plain numbers: (a), (i), P1. */
+.text ol.lbl{list-style:none;counter-reset:lbl;padding-left:2.6rem}
+.text ol.lbl>li{counter-increment:lbl;position:relative}
+.text ol.lbl>li::before{position:absolute;left:-2.9rem;width:2.5rem;text-align:right;
+  color:var(--ink-2);font-variant-numeric:tabular-nums}
+.text ol.lbl-decimal>li::before{content:var(--pre) counter(lbl,decimal) var(--suf)}
+.text ol.lbl-lower-roman>li::before{content:var(--pre) counter(lbl,lower-roman) var(--suf)}
+.text ol.lbl-upper-roman>li::before{content:var(--pre) counter(lbl,upper-roman) var(--suf)}
+.text ol.lbl-lower-alpha>li::before{content:var(--pre) counter(lbl,lower-alpha) var(--suf)}
+.text ol.lbl-upper-alpha>li::before{content:var(--pre) counter(lbl,upper-alpha) var(--suf)}
 .text dl{max-width:34rem}
 .text dt{font-weight:600;margin-top:.8em}
 .text dd{margin:0 0 .5em 1.2rem}
@@ -248,6 +258,7 @@ th{font-weight:700;border-bottom:1.5px solid var(--ink-3)}
 .pullquote{margin:1.6rem 0 1.6rem 1.2rem;color:var(--ink-2);max-width:34rem;
   border-left:2px solid var(--rule);padding-left:1rem}
 .centered{text-align:center}
+.centered>.frame{text-align:left;margin-left:auto;margin-right:auto}
 .frame{border:1px solid var(--rule);padding:1rem 1.2rem;margin:1.6rem 0;max-width:37rem;
   background:var(--vellum-2)}
 .epigraph{margin:0 0 2.4rem;padding:0;font-style:italic;color:var(--ink-2);max-width:30rem}

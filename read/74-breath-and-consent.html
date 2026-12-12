@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breath and Consent · Finding Mind</title>
+<link rel="canonical" href="https://findingmind.io/read/74-breath-and-consent.html">
+<meta name="description" content="Breath and Consent">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../book.css">
+<link rel="stylesheet" href="../katex/katex.min.css">
+<script defer src="../katex/katex.min.js"></script>
+<script defer src="../katex/auto-render.min.js"></script>
+<script defer src="../macros.js"></script>
+<script defer src="../reader.js"></script>
+</head>
+<body class="readpage">
+
+<a class="skip" href="#main">Skip to text</a>
+<div class="reader">
+<nav class="rail" aria-label="Contents"><div class="rail-in"><a class="rail-home" href="../index.html">Finding Mind</a><a class="rail-util" href="ledger.html">The ledger</a><a class="rail-util" href="contact.html">Comments</a><h2 class="rail-act">The Pledge</h2><a class="rail-ch" href="permitted-say.html"><span class="rn rn-i">⁂</span><span class="rt">The Permitted Say</span></a><a class="rail-ch" href="01-prolegomena-to-finding-mind.html"><span class="rn">1</span><span class="rt">Prolegomena to Finding Mind</span></a><a class="rail-ch" href="02-the-ordinary-world.html"><span class="rn">2</span><span class="rt">The Ordinary World</span></a><a class="rail-ch" href="03-information-causation-and-the-blind-spot.html"><span class="rn">3</span><span class="rt">Information, Causation, and the Blind Spot</span></a><a class="rail-ch" href="04-finding-the-shape.html"><span class="rn">4</span><span class="rt">Finding the Shape</span></a><a class="rail-ch" href="05-inside-and-outside-and-what-it-means-to-assume.html"><span class="rn">5</span><span class="rt">Inside and Outside, and What it Means to Assume the Virtue</span></a><a class="rail-ch" href="06-four-stories-and-the-one-i-was-already-telling.html"><span class="rn">6</span><span class="rt">Four Stories, and the One i Was Already Telling</span></a><a class="rail-ch" href="how-to-read-this-book.html"><span class="rn rn-i">⁂</span><span class="rt">How to Read This Book</span></a><a class="rail-ch" href="related-work-and-where-this-differs.html"><span class="rn rn-i">⁂</span><span class="rt">Related Work, and Where This Differs</span></a><h2 class="rail-act">The Turn</h2><a class="rail-ch" href="foam-born.html"><span class="rn rn-i">⁂</span><span class="rt">The Foam-Born</span></a><h3 class="rail-part">The Machinery: From GSLTs to Cost-Accounted Theories</h3><a class="rail-ch" href="07-what-a-language-presentation-is-and-why-it-com.html"><span class="rn">7</span><span class="rt">What a Language Presentation Is, and Why It Comes First</span></a><a class="rail-ch" href="08-graph-structured-lambda-theories.html"><span class="rn">8</span><span class="rt">Graph-Structured Lambda Theories</span></a><a class="rail-ch" href="09-interactive-gslts-and-the-site-of-interaction.html"><span class="rn">9</span><span class="rt">Interactive GSLTs, and the Site of Interaction</span></a><a class="rail-ch" href="10-continued-interactive-gslts.html"><span class="rn">10</span><span class="rt">Continued Interactive GSLTs</span></a><a class="rail-ch" href="11-the-category-of-gslts.html"><span class="rn">11</span><span class="rt">The Category of GSLTs</span></a><a class="rail-ch" href="12-the-cost-monad.html"><span class="rn">12</span><span class="rt">The Cost Monad</span></a><a class="rail-ch" href="13-the-history-monad.html"><span class="rn">13</span><span class="rt">The History Monad</span></a><a class="rail-ch" href="14-grading-from-weight-maps-to-the-where-clause.html"><span class="rn">14</span><span class="rt">Grading: From Weight Maps to the Where-Clause</span></a><a class="rail-ch" href="15-interventions-at-the-cut.html"><span class="rn">15</span><span class="rt">Interventions at the Cut</span></a><a class="rail-ch" href="16-cost-accounted-rho.html"><span class="rn">16</span><span class="rt">Cost-Accounted Rho</span></a><a class="rail-ch" href="17-conversion-enzymes-and-the-virtual-token.html"><span class="rn">17</span><span class="rt">Conversion, Enzymes, and the Virtual Token</span></a><a class="rail-ch" href="18-the-labeled-transition-system-and-context-deco.html"><span class="rn">18</span><span class="rt">The Labeled Transition System and Context-Decorated HML</span></a><a class="rail-ch" href="19-what-goes-into-a-logic.html"><span class="rn">19</span><span class="rt">What Goes Into a Logic</span></a><a class="rail-ch" href="20-scopes-and-the-fixed-points-that-generate-them.html"><span class="rn">20</span><span class="rt">Scopes, and the Fixed Points that Generate Them</span></a><a class="rail-ch" href="21-generating-type-systems-oslf-and-the-hypercube.html"><span class="rn">21</span><span class="rt">Generating Type Systems: OSLF and the Hypercube</span></a><a class="rail-ch" href="22-instruments-making-structure-visible-to-bisimu.html"><span class="rn">22</span><span class="rt">Instruments: Making Structure Visible to Bisimulation</span></a><a class="rail-ch" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html"><span class="rn">23</span><span class="rt">The Manufacture: A Logic With Its Adequacy Theorem</span></a><h3 class="rail-part">Realization: From the Calculus to the Machine</h3><a class="rail-ch" href="24-the-store-is-the-denotation.html"><span class="rn">24</span><span class="rt">The Store Is the Denotation</span></a><a class="rail-ch" href="25-names-without-names-combinators-and-the-matrix.html"><span class="rn">25</span><span class="rt">Names Without Names: Combinators and the Matrix Machine</span></a><a class="rail-ch" href="26-what-the-machine-prices.html"><span class="rn">26</span><span class="rt">What the Machine Prices</span></a><h3 class="rail-part">Ecology as Cognitive Architecture</h3><a class="rail-ch" href="27-the-mortal-scientist.html"><span class="rn">27</span><span class="rt">The Mortal Scientist</span></a><a class="rail-ch" href="28-learning-to-play.html"><span class="rn">28</span><span class="rt">Learning to Play</span></a><a class="rail-ch" href="29-composing-learners.html"><span class="rn">29</span><span class="rt">Composing Learners</span></a><a class="rail-ch" href="30-enzymes-and-individuals.html"><span class="rn">30</span><span class="rt">Enzymes and Individuals</span></a><a class="rail-ch" href="31-a-network-that-learns-by-rewriting.html"><span class="rn">31</span><span class="rt">A Network That Learns by Rewriting</span></a><a class="rail-ch" href="32-tubular-agents.html"><span class="rn">32</span><span class="rt">Tubular Agents</span></a><h3 class="rail-part">Suffering: Homeostasis and the Learner&#x27;s Own Account</h3><a class="rail-ch" href="33-suffering-a-learner-s-view-of-its-own-account.html"><span class="rn">33</span><span class="rt">Suffering: A Learner’s View of Its Own Account</span></a><h3 class="rail-part">Situating the Learner: A Variety of Possible Physics</h3><a class="rail-ch" href="34-the-learner-s-world-already-has-a-physics.html"><span class="rn">34</span><span class="rt">The Learner’s World Already Has a Physics</span></a><a class="rail-ch" href="35-the-reversibility-construction.html"><span class="rn">35</span><span class="rt">The Reversibility Construction</span></a><a class="rail-ch" href="36-causal-structure-and-time.html"><span class="rn">36</span><span class="rt">Causal Structure and Time</span></a><a class="rail-ch" href="37-decoration-one-map-many-semirings.html"><span class="rn">37</span><span class="rt">Decoration: One Map, Many Semirings</span></a><a class="rail-ch" href="38-conservation-and-what-it-costs-to-have-it.html"><span class="rn">38</span><span class="rt">Conservation, and What It Costs to Have It</span></a><a class="rail-ch" href="39-extended-modal-operators.html"><span class="rn">39</span><span class="rt">Extended Modal Operators</span></a><a class="rail-ch" href="40-complex-amplitudes-and-where-the-coherence-is.html"><span class="rn">40</span><span class="rt">Complex Amplitudes, and Where the Coherence Is</span></a><a class="rail-ch" href="41-synthesis-the-full-structure.html"><span class="rn">41</span><span class="rt">Synthesis: The Full Structure</span></a><a class="rail-ch" href="42-entropy-and-the-cost-of-staying-level.html"><span class="rn">42</span><span class="rt">Entropy, and the Cost of Staying Level</span></a><a class="rail-ch" href="43-discussion-and-future-directions.html"><span class="rn">43</span><span class="rt">Discussion and Future Directions</span></a><h3 class="rail-part">Why Scientists Get Misled: Emergent Ontology in Massive Agent Populations</h3><a class="rail-ch" href="44-introduction.html"><span class="rn">44</span><span class="rt">Introduction</span></a><a class="rail-ch" href="45-ontological-isolation.html"><span class="rn">45</span><span class="rt">Ontological Isolation</span></a><a class="rail-ch" href="46-agents-and-the-scientific-method.html"><span class="rn">46</span><span class="rt">Agents and the Scientific Method</span></a><a class="rail-ch" href="47-behavioral-primes.html"><span class="rn">47</span><span class="rt">Behavioral Primes</span></a><a class="rail-ch" href="48-massive-populations-and-communication-degradat.html"><span class="rn">48</span><span class="rt">Massive Populations and Communication Degradation</span></a><a class="rail-ch" href="49-the-logical-topology-and-compactness.html"><span class="rn">49</span><span class="rt">The Logical Topology and Compactness</span></a><a class="rail-ch" href="50-coherence-clusters-and-their-nerve.html"><span class="rn">50</span><span class="rt">Coherence Clusters and Their Nerve</span></a><a class="rail-ch" href="51-the-apparent-ontology.html"><span class="rn">51</span><span class="rt">The Apparent Ontology</span></a><a class="rail-ch" href="52-open-gaps-and-future-work.html"><span class="rn">52</span><span class="rt">Open Gaps and Future Work</span></a><a class="rail-ch" href="53-discussion.html"><span class="rn">53</span><span class="rt">Discussion</span></a><h3 class="rail-part">Origins of Life: Assembly Theory, Phase Transitions, and Replication</h3><a class="rail-ch" href="54-introduction.html"><span class="rn">54</span><span class="rt">Introduction</span></a><a class="rail-ch" href="55-assembly-theory-causal-depth-and-copy-number.html"><span class="rn">55</span><span class="rt">Assembly Theory: Causal Depth and Copy Number</span></a><a class="rail-ch" href="56-replication-as-a-fixed-point.html"><span class="rn">56</span><span class="rt">Replication as a Fixed Point</span></a><a class="rail-ch" href="57-smith-s-phase-transition-and-the-density-of-at.html"><span class="rn">57</span><span class="rt">Smith’s Phase Transition and the Density of Attractors</span></a><a class="rail-ch" href="58-metabolism-energy-gradients-and-the-ecosystem.html"><span class="rn">58</span><span class="rt">Metabolism, Energy Gradients, and the Ecosystem</span></a><a class="rail-ch" href="59-assembly-index-and-the-depth-of-the-fractal-le.html"><span class="rn">59</span><span class="rt">Assembly Index and the Depth of the Fractal Learner</span></a><a class="rail-ch" href="60-scope-and-manufacture.html"><span class="rn">60</span><span class="rt">Scope and Manufacture</span></a><a class="rail-ch" href="61-open-gaps.html"><span class="rn">61</span><span class="rt">Open Gaps</span></a><a class="rail-ch" href="62-discussion.html"><span class="rn">62</span><span class="rt">Discussion</span></a><h3 class="rail-part">Conclusion</h3><a class="rail-ch" href="what-has-been-built.html"><span class="rn rn-i">⁂</span><span class="rt">What Has Been Built</span></a><a class="rail-ch" href="a-view-from-inside-the-framework.html"><span class="rn rn-i">⁂</span><span class="rt">A View from Inside the Framework</span></a><a class="rail-ch" href="what-remains-to-be-done.html"><span class="rn rn-i">⁂</span><span class="rt">What Remains to Be Done</span></a><h2 class="rail-act">The Prestige</h2><a class="rail-ch" href="begotten.html"><span class="rn rn-i">⁂</span><span class="rt">begotten not made</span></a><h3 class="rail-part">The Method, and What It Left Out</h3><a class="rail-ch" href="63-how-the-trick-was-done.html"><span class="rn">63</span><span class="rt">How the Trick Was Done</span></a><a class="rail-ch" href="64-everything-so-far-was-turing-complete.html"><span class="rn">64</span><span class="rt">Everything So Far Was Turing Complete</span></a><a class="rail-ch" href="65-the-tower-of-oracle-extensions.html"><span class="rn">65</span><span class="rt">The Tower of Oracle Extensions</span></a><a class="rail-ch" href="66-not-every-cut-is-an-aperture.html"><span class="rn">66</span><span class="rt">Not Every Cut Is an Aperture</span></a><a class="rail-ch" href="67-where-does-agency-live.html"><span class="rn">67</span><span class="rt">Where Does Agency Live?</span></a><a class="rail-ch" href="68-choice-principles-are-the-types-schedulers-are.html"><span class="rn">68</span><span class="rt">Choice Principles are the Types; Schedulers are the Terms</span></a><a class="rail-ch" href="69-consciousness-and-the-world-it-comes-with.html"><span class="rn">69</span><span class="rt">Consciousness, and the World It Comes With</span></a><a class="rail-ch" href="70-what-these-chapters-owe.html"><span class="rn">70</span><span class="rt">What These Chapters Owe</span></a><h3 class="rail-part">Reference, Simulation, Reception, and a Future Metaphysics</h3><a class="rail-ch" href="71-what-a-symbol-system-would-have-to-be.html"><span class="rn">71</span><span class="rt">What a Symbol System Would Have to Be</span></a><a class="rail-ch" href="72-on-lying-as-the-origin-of-meaning.html"><span class="rn">72</span><span class="rt">On Lying as the Origin of Meaning</span></a><a class="rail-ch" href="73-four-pressures-one-ledger.html"><span class="rn">73</span><span class="rt">Four Pressures, One Ledger</span></a><a class="rail-ch" aria-current="page" href="74-breath-and-consent.html"><span class="rn">74</span><span class="rt">Breath and Consent</span></a><a class="rail-ch" href="75-if-this-is-a-simulation-which-kind.html"><span class="rn">75</span><span class="rt">If This Is a Simulation, Which Kind</span></a><a class="rail-ch" href="76-what-it-is-like-to-be-a-bot.html"><span class="rn">76</span><span class="rt">What It Is Like to Be a Bot</span></a><a class="rail-ch" href="77-how-life-like-is-life-like-enough.html"><span class="rn">77</span><span class="rt">How Life-Like Is Life-Like Enough?</span></a><a class="rail-ch" href="78-inhabiting-choice.html"><span class="rn">78</span><span class="rt">Inhabiting Choice</span></a><a class="rail-ch" href="79-any-future-metaphysics.html"><span class="rn">79</span><span class="rt">Any Future Metaphysics</span></a><a class="rail-ch" href="right-sizing.html"><span class="rn rn-i">⁂</span><span class="rt">Right-Sizing</span></a></div></nav>
+<main id="main" class="text ">
+<header class="chead"><p class="kicker">Chapter 74</p><h1>Breath and Consent</h1></header>
+<p>The last chapter ended with a population that can starve a member, and with the
+remark that a system which cannot be cut off by the population it serves has no
+resolver under that population’s control.
+This chapter is about a weakness in starvation as an instrument, and about what
+bodies use in its place.
+Starvation acts on a stock, and a member with a large enough stock can outlast
+it.
+A body has a second instrument that the member’s stock does not enter into at
+all.
+The member has to breathe.</p>
+<p>The view taken here is one this book has been working toward since the Turn:
+agents and coordination all the way down.
+A cell is treated as an autonomous agent, there on terms, and a body as a
+collective that governs its members and is governed by what its members will
+accept.
+Lewis Thomas’s essays in <em>The Lives of a Cell</em> take the same view from the
+side of biology, in which a cell is already a community and an organism is a
+community of those [<a class="cite" href="bibliography.html#bib-Thomas1974" data-cite="Thomas1974">390</a>].
+The vocabulary of this chapter is therefore political on purpose.
+There is a roll, a franchise, a ballot, a quorum and a rule of law, and the
+claim is that these words describe a tissue as well as they describe a town.</p>
+<p>The chapter follows the position paper [<a class="cite" href="bibliography.html#bib-BreathNote" data-cite="BreathNote">368</a>], and it is a position
+in the sense of Abramsky’s <em>Proofs as Processes</em> [<a class="cite" href="bibliography.html#bib-abramskyPaP" data-cite="abramskyPaP">99</a>]: it
+lands no theorem of consequence.
+It sets out a dictionary, a minimal formal object, a little bookkeeping that
+follows from the definitions, a list of results that appear to transfer from a
+neighboring construction, one conjecture, and an account of where the position
+is weakest.
+Every numbered statement carries its status in its name.
+A <em>Proposition</em> is bookkeeping that follows from a definition.
+A <em>Transfer</em> is a result proved elsewhere for a different world and not
+yet re-proved here.
+A prediction is something biology could contradict.
+There are two conjectures.
+The aim is to make a space in which the question can be argued about.</p>
+<h2 id="sec-74-1"><span class="secnum">74.1</span> The observation</h2>
+<p>Chapter <a class="xref" href="32-tubular-agents.html#top" data-ref="ch:tub">32</a> asked why animals are tubes, and then why breathing is not
+eating, and answered the second question with two parameters of the channel,
+an occupancy ratio and a separability (§<a class="xref" href="32-tubular-agents.html#sec-32-5" data-ref="tub:sec:rate">32.5</a>).
+That answer is about plumbing.
+It explains why a lung may be a bag where a gut must be a tube.
+It does not ask why there should be two intakes at all, or what the organism
+would lose if there were one.</p>
+<p>Look at what an animal takes in.
+It holds a stock of reductant: fat, glycogen, the contents of the gut.
+The stock is exclusive, it can be accumulated, it can be taken by predation and
+passed on by inheritance, and it is very unequally distributed.
+The animal also receives a ration of oxidant, which is none of those things.
+It cannot be kept for more than a few minutes, it cannot be taken from a
+neighbor, and it arrives at very nearly the same partial pressure for every
+creature in the room.
+And the biochemistry is arranged so that the stock can be spent at full yield
+only against the ration, a unit at a time, at the moment of spending.</p>
+<p>Those are the two access profiles of Definition <a class="xref" href="27-the-mortal-scientist.html#definition-27-12" data-ref="sci:def:source">27.12</a>, a prey
+and a source, with the source gating the spending of the prey.
+They are also the two profiles of a polity’s capital and its franchise.
+i cannot unsee the similarity.
+The proposal of this chapter is that it should be taken literally inside the
+mortal scientist framework, and that doing so says something in both
+directions: about why colonies of cells breathe, and about what a colony of
+mortal computations would have to breathe.</p>
+<h5 id="p-1">The word.</h5>
+<p>The ration is issued <em>to</em> a member <em>by</em> something else, and what it
+gates is the member’s own expenditure.
+The consent of the title is the member’s.
+A cell in a body is governed, and it is there on terms: it accepts the
+collective’s rule, and the specialization that goes with it, in exchange for
+the benefits of taking part.
+i use the word in a narrow sense, which Definition <a class="xref" href="74-breath-and-consent.html#definition-74-7" data-ref="br:def:consent">74.7</a> makes
+exact.
+Nothing in it presumes deliberation.
+It does presume something that deserves to be called a will, and
+Observation <a class="xref" href="74-breath-and-consent.html#observation-74-2" data-ref="br:obs:exit">74.2</a> says what: at every moment a member may keep the
+terms, leave, or break them.</p>
+<h2 id="sec-74-2"><span class="secnum">74.2</span> What biology says</h2>
+<p>The comparative literature does not describe a separation that was designed.
+It describes one channel that was repeatedly and partially pulled apart.
+Pharyngeal slits appear to have served feeding first, and the vertebrate
+pharynx still serves both functions [<a class="cite" href="bibliography.html#bib-GrahamRichardson2012" data-cite="GrahamRichardson2012">374</a>].
+Gills have a single origin, plausibly tied to the move from sessile filter
+feeding to active swimming [<a class="cite" href="bibliography.html#bib-GillisTidswell2017" data-cite="GillisTidswell2017">373</a>].
+Lungs are outpocketings of the foregut.
+Breathing is, historically, a specialization of the front of the gut.</p>
+<p>Three pressures recur in the accounts of why the channels were pulled apart.
+The first is duty cycle: feeding can be batched and gas exchange cannot be
+suspended, and the mammalian secondary palate is commonly read as permitting
+chewing without interrupting ventilation [<a class="cite" href="bibliography.html#bib-Crompton2017" data-cite="Crompton2017">370</a>].
+The second is metabolic rate: Farmer argues that lungs are an adaptation for
+oxygenating the heart of large, active fishes [<a class="cite" href="bibliography.html#bib-Farmer1997" data-cite="Farmer1997">371</a>].
+The third is oxygen as the binding constraint: low oxygen goes with few
+carnivores [<a class="cite" href="bibliography.html#bib-Sperling2013" data-cite="Sperling2013">388</a>], and small, thin animals tolerate oxygen levels
+that would exclude large active ones [<a class="cite" href="bibliography.html#bib-KnollSperling2014" data-cite="KnollSperling2014">379</a>].</p>
+<p>Two different separations are in play, and that literature is almost entirely
+about one of them.</p>
+<ul><li><p>The <em>channels</em>, airway and foodway, are separated by anatomy: late,
+repeatedly and incompletely. Selection did that, and Chapter <a class="xref" href="32-tubular-agents.html#top" data-ref="ch:tub">32</a>
+accounts for its form.</p></li><li><p>The <em>tokens</em>, oxidant and reductant, are separated by chemistry,
+from the start. No organism was ever offered the option of converting one into
+the other. What selection did, and what needs explaining, is build bodies whose
+members <em>cannot do without the ration</em>.</p></li></ul>
+<p>The second is the subject here.
+The firewall between the two flavors was not evolved.
+The dependence on it was.</p>
+<h2 id="sec-74-3"><span class="secnum">74.3</span> The polity, in brief</h2>
+<p>The neighboring construction is a polity built in the cost-accounted
+calculus [<a class="cite" href="bibliography.html#bib-Polity" data-cite="Polity">385</a>].
+It is not developed elsewhere in this book, so this section states what the
+chapter uses.
+Nothing here is re-proved.</p>
+<section class="thm plain thm-definition" id="definition-74-1" data-kind="Definition" data-num="74.1"><header><span class="thm-kind">Definition 74.1</span> <span class="thm-name">The polity</span><a class="permalink" href="#definition-74-1" aria-label="Link to Definition 74.1">¶</a></header><p>
+Fix citizens \(A_1,\dots,A_n\) and an epoch counter.
+Two flavors: <em>capital</em> \(\brC\) and <em>franchise</em> \(\brV\).
+The polity is the parallel composition of a <em>roll</em>, a persistent process
+answering whether a signature is registered; an <em>issue</em>, which each epoch
+places one \(\brV\) token on a located stack for each registered citizen; a
+<em>ballot</em>, which consumes \(\brV\) tokens and on reaching a quorum \(q\) emits
+an <em>office</em>; a <em>rent</em> enzyme, which pays the holder of the office \(R\)
+units of capital per epoch for a tenure of \(T\) epochs; and a <em>market</em>,
+which consumes capital.</p></section>
+<p>The franchise is a source keyed to identity: persistent, rate-limited,
+non-exclusive, and void if unspent, because the epoch is in the name of the
+stack it is issued on.
+Capital is a stock.
+A vote can be bought, at a price of \(\theta\) units of capital.
+Four results of [<a class="cite" href="bibliography.html#bib-Polity" data-cite="Polity">385</a>] are used below.</p>
+<ul><li><p><strong>The political cycle.</strong> Capital buys \(q\) votes, the votes make a
+tenure, and the tenure pays rent. The yield of that cycle is
+\(Y = RT/(q\theta)\). The polity has the <em>rule of law</em> when every cycle
+through a ballot has yield at most one. The pathology is the cycle and not the
+edge: a vote that can be bought is harmless while buying a quorum does not pay.</p></li><li><p><strong>Two obstructions.</strong> A polity can obstruct the conversion in two
+ways. Topologically, by ensuring no capability reaches the franchise from a
+holder of capital, which deletes the edge. Economically, by keeping
+\(RT \le q\theta\). Pricing the vote fairly, which is what the arbitrage removal
+of Chapter <a class="xref" href="17-conversion-enzymes-and-the-virtual-token.html#top" data-ref="ch:vtok">17</a> would do, is not a repair. Its fixed point is the
+polity in which buying an office is fairly priced.</p></li><li><p><strong>The ratchet.</strong> A stock cannot be outbid by a flow. The franchise is
+reissued each epoch and cannot be saved, and capital persists, so only one side
+of the exchange compounds. Equalizing the initial distribution of capital
+delays capture and does not change its direction.</p></li><li><p><strong>Sale collapses to delegation.</strong> If the ballot demands a fresh
+attestation drawn from the roll at the moment of casting, no transfer of tokens
+enables a cast. A briber must hold a standing capability that draws on the
+roll. A sale leaves nothing behind. A delegation leaves a persistent forwarder
+in the term, which an auditor can look for.</p></li></ul>
+<p>The detection results of Chapter <a class="xref" href="30-enzymes-and-individuals.html#top" data-ref="ch:eng">30</a> apply to the polity as they
+stand: how strongly a diverted supply shows up is governed by the cycles of the
+conversion graph (Theorems <a class="xref" href="30-enzymes-and-individuals.html#theorem-30-1" data-ref="eng:thm:detect">30.1</a> and <a class="xref" href="30-enzymes-and-individuals.html#theorem-30-2" data-ref="eng:thm:foster">30.2</a>).</p>
+<h2 id="sec-74-4"><span class="secnum">74.4</span> Scope: things that move</h2>
+<p>Before the construction, a restriction on what it is about.
+It was arrived at by objection.</p>
+<p>Ben Goertzel, in conversation, put the sea cucumber against the thesis: here is
+an animal in which breathing and eating are not separated.
+A holothurian ventilates through its cloaca.
+Its respiratory trees are blind-ended branches of the hind gut, rhythmically
+inflated with seawater, and the same epithelium takes up food
+particles [<a class="cite" href="bibliography.html#bib-Jaeckle2013" data-cite="Jaeckle2013">378</a>].
+Under stress many species eject the gut, sometimes with a respiratory tree, and
+regenerate what was lost [<a class="cite" href="bibliography.html#bib-Okada2019" data-cite="Okada2019">382</a>].
+The objection is right about the plumbing.
+The channels are contingent, and here the ration and some of the stock enter
+through one port.
+But the tokens are untouched.
+A cell of a sea cucumber holds reductant as stock, receives oxidant as a
+ration, and spends the first at full yield only against the second.
+Sharing a pipe does not merge the flavors, any more than paying taxes and
+voting at the same town hall merges money and votes.
+The thesis is about the flavors.</p>
+<p>The objection has stronger forms.
+Yeast ferments and thrives.
+Plants make their own oxidant in every green cell.
+Neither is troubled by the compact described below, and both hold together
+well enough.
+The thesis needs a hypothesis, and i think the right one is this.</p>
+<section class="thm plain thm-definition" id="definition-74-2" data-kind="Definition" data-num="74.2"><header><span class="thm-kind">Definition 74.2</span> <span class="thm-name">Acting as one</span><a class="permalink" href="#definition-74-2" aria-label="Link to Definition 74.2">¶</a></header><p>
+A collective at a cut <em>acts as one</em> when it produces, per epoch, a single
+outcome that no member can produce separately and that binds every member.
+It <em>moves autonomously</em> when that outcome is a displacement of the whole,
+chosen by the collective.</p></section>
+<p>The claims of this chapter are restricted to collectives that move
+autonomously.
+There are three reasons, and they are reasons and not a filter applied after
+the cases came in.
+<em>Movement is power in the present.</em>
+A sessile body can live on stock and patience.
+A body that moves needs work now, in bursts, and that is where a ration binds
+and a stock does not help.
+<em>Mobility is what makes defection dangerous.</em>
+A member that can move can go to the supply.
+The cells of a plant are walled in place, and a growth that defects stays where
+it started.
+<em>Movement is one decision for the whole body.</em>
+Where to go is a single outcome that binds every member, and it supplies the
+collective with something the polity has and a bag of cells lacks: a ballot.</p>
+<h2 id="sec-74-5"><span class="secnum">74.5</span> The respiratory world</h2>
+<p>The polity cannot be reused as it stands, and the reason is instructive.
+There, the franchise gates <em>collective</em> decisions only; capital is spent in
+the market without reference to it.
+In an animal the ration gates <em>private</em> spending as well.
+The two flavors and their access profiles are the same.
+The enzymes are not.</p>
+<section class="thm plain thm-definition" id="definition-74-3" data-kind="Definition" data-num="74.3"><header><span class="thm-kind">Definition 74.3</span> <span class="thm-name">The respiratory world</span><a class="permalink" href="#definition-74-3" aria-label="Link to Definition 74.3">¶</a></header><p>
+Fix members \(A_1,\dots,A_n\) and an epoch counter.
+Four flavors: a reductant \(\brR\), an oxidant \(\brX\), work \(\brW\), and a residue
+\(\brZ\).
+All are linear.
+The world is the parallel composition of</p>
+<ol class="lbl lbl-lower-roman" style="--pre:'(';--suf:')'"><li id="item-8-1"><p>a <em>roll</em>, a persistent process answering whether a signature is a
+registered member, together with <em>admit</em> and <em>revoke</em> capabilities
+that rewrite it and are held by no member;</p></li><li id="item-8-2"><p>an <em>issue</em>, which each epoch \(e\) places a quantum \(x\) of \(\brX\) on a
+located stack \(x_i^{e}\), named by the roll, the epoch and the member’s
+signature, for each registered \(A_i\);</p></li><li id="item-8-3"><p>a <em>purse</em> for each member, a located stack of \(\brR\) that persists
+across epochs;</p></li><li id="item-8-4"><p>a <em>respiration</em> enzyme \(a : \brR \otimes \brX \to \brW\) of rate
+\(\brya\), whose guard demands a token of \(\brX\) of the <em>current</em> epoch;</p></li><li id="item-8-5"><p>a <em>fermentation</em> enzyme \(f : \brR \to \brW \otimes \brZ\) of rate
+\(\bryf < \brya\), with throughput at most \(\varphi\) per member per epoch, which
+places its residue on a name shared by the colony;</p></li><li id="item-8-6"><p>a <em>growth</em> enzyme, which turns \(k\) units of work into a new body
+\(\brM\), and a <em>forage</em> enzyme by which a living body gathers \(\rho\) units
+of \(\brR\) per epoch for a tenure of \(T\) epochs at a maintenance cost of \(b\)
+units of work per epoch;</p></li><li id="item-8-7"><p>a <em>motor</em> enzyme \(m : \brW^{\ast q} \to \brA\), which consumes \(q\)
+units of work contributed in one epoch and emits one act of the whole
+collective.</p></li></ol></section>
+<p>For orientation: in aerobic eukaryotes \(\brya/\bryf\) is on the order of
+fifteen, and the residue of fermentation is an acid.</p>
+<section class="thm remarkish thm-observation" id="observation-74-1" data-kind="Observation" data-num="74.1"><header><span class="thm-kind">Observation 74.1</span> <span class="thm-name">Two profiles</span><a class="permalink" href="#observation-74-1" aria-label="Link to Observation 74.1">¶</a></header><p>
+By construction \(\brX\) is a source in the sense of
+Definition <a class="xref" href="27-the-mortal-scientist.html#definition-27-12" data-ref="sci:def:source">27.12</a>, additionally keyed to membership: persistent,
+rate-limited by the issuer, and not accumulable, because the epoch is in the
+name of the stack.
+An unspent ration is not forbidden next epoch.
+It is unreachable.
+\(\brR\) is a stock.
+These are the profiles of \(\brV\) and \(\brC\) in the polity, and the comparison
+with physiology is direct: oxygen is rate-limited by diffusion, barely
+storable, non-exclusive and non-adaptive, and food is none of these.</p></section>
+<section class="thm plain thm-definition" id="definition-74-4" data-kind="Definition" data-num="74.4"><header><span class="thm-kind">Definition 74.4</span> <span class="thm-name">Ration and issuer</span><a class="permalink" href="#definition-74-4" aria-label="Link to Definition 74.4">¶</a></header><p>
+Fix a cut.
+The <em>ration</em> of a member \(A_i\) at epoch \(e\) is the quantity \(X_i(e)\) of
+current-epoch \(\brX\) on channels \(A_i\) holds.
+Its <em>issuer</em> is the emitter of those tokens, which lies on the other side
+of the cut from \(A_i\).</p></section>
+<section class="thm remarkish thm-remark" id="remark-74-1" data-kind="Remark" data-num="74.1"><header><span class="thm-kind">Remark 74.1</span> <span class="thm-name">Breath is a second gate with the epoch in its name</span><a class="permalink" href="#remark-74-1" aria-label="Link to Remark 74.1">¶</a></header><p>
+In the cost-accounted calculus of Chapter <a class="xref" href="16-cost-accounted-rho.html#top" data-ref="ch:carho">16</a> a metered step is a
+process that runs once a token of a given signature arrives.
+A breathing step is a metered step inside a second gate of the same kind, whose
+signature is indexed by the epoch.
+The inner gate is fed from a stack the process owns.
+The outer gate is fed from a stack somebody else refills.
+Everything else in this chapter is commentary on that asymmetry.</p></section>
+<h3 id="sec-74-5-1"><span class="secnum">74.5.1</span> Four pieces of bookkeeping</h3>
+<section class="thm plain thm-proposition" id="proposition-74-1" data-kind="Proposition" data-num="74.1"><header><span class="thm-kind">Proposition 74.1</span> <span class="thm-name">The ration bounds power</span><a class="permalink" href="#proposition-74-1" aria-label="Link to Proposition 74.1">¶</a></header><p>
+In a respiratory world the work done by member \(A_i\) in epoch \(e\) from a purse
+of \(r_i\) satisfies
+<span class="math-d">\[W_i(e) \;\le\; \brya\,\min\bigl(X_i(e),\, r_i\bigr)
+  \;+\; \bryf\,\min\bigl(\varphi,\; r_i - \min(X_i(e), r_i)\bigr).\]</span>
+In particular the aerobic work of the whole colony in an epoch is at most
+\(\brya\, n\, x\), whatever the distribution of \(\brR\).</p></section>
+<section class="proof"><header>Proof</header><p>Work is produced only by \(a\) and \(f\).
+Each firing of \(a\) consumes one current-epoch token of \(\brX\), and \(A_i\) holds
+\(X_i(e)\) of them; each firing of either enzyme consumes one \(\brR\).
+The second term is the cap on \(f\).
+Summing the first term over members, with \(nx\) tokens issued, gives the last
+clause.</p></section>
+<p>This is trivial, and it is the point.
+A member’s <em>capacity to act in the present</em> is bounded by something its
+wealth does not enter into.
+Physiology calls the bound aerobic scope.</p>
+<section class="thm plain thm-definition" id="definition-74-5" data-kind="Definition" data-num="74.5"><header><span class="thm-kind">Definition 74.5</span> <span class="thm-name">Obligate member; asphyxiation</span><a class="permalink" href="#definition-74-5" aria-label="Link to Definition 74.5">¶</a></header><p>
+A member is <em>obligate</em> when \(b > \bryf\varphi\): fermentation at full
+throughput does not cover its maintenance.
+A member is <em>dead by asphyxiation</em> at epoch \(e\) when it is obligate and
+\(\brya X_i(e) + \bryf\varphi < b\).</p></section>
+<section class="thm plain thm-proposition" id="proposition-74-2" data-kind="Proposition" data-num="74.2"><header><span class="thm-kind">Proposition 74.2</span> <span class="thm-name">Revocation does not see the purse</span><a class="permalink" href="#proposition-74-2" aria-label="Link to Proposition 74.2">¶</a></header><p>
+Let \(A_i\) be obligate, holding no \(\brX\) channel but its own.
+If \(A_i\) is struck from the roll during epoch \(e\) it is dead by asphyxiation at
+epoch \(e+1\), for every value of \(r_i\).
+By contrast, with a ration that covers its maintenance and no further
+foraging, its latency to death by starvation is \(r_i\,\brya / b\) epochs.</p></section>
+<section class="proof"><header>Proof</header><p>At \(e+1\) the issue consults the roll and places nothing on \(x_i^{e+1}\); the
+tokens on \(x_i^{e}\) do not satisfy the guard of \(a\).
+So \(X_i(e+1)=0\), and the condition of Definition <a class="xref" href="74-breath-and-consent.html#definition-74-5" data-ref="br:def:obligate">74.5</a> is
+\(\bryf\varphi < b\), which is obligateness.
+The second clause divides the purse by the burn.</p></section>
+<p>Death in the Turn is a stack reaching zero (Lemma <a class="xref" href="27-the-mortal-scientist.html#lemma-27-1" data-ref="sci:lem:exposure">27.1</a>).
+A mortal computation in a respiratory world has <em>two</em> such boundaries,
+with different clocks.
+One is reached at a latency proportional to its stock.
+The other is reached in one epoch and is indifferent to stock.
+Wealth buys time against the first and none against the second.
+That is the property a rule of law needs from an enforcement mechanism, and it
+is half of the title.
+The coalition of Observation <a class="xref" href="73-four-pressures-one-ledger.html#observation-73-4" data-ref="st:obs:coalition">73.4</a> forces a member by refusing
+its receipts.
+This is the form of that forcing which a rich member cannot wait out.</p>
+<section class="thm plain thm-proposition" id="proposition-74-3" data-kind="Proposition" data-num="74.3"><header><span class="thm-kind">Proposition 74.3</span> <span class="thm-name">The consent window</span><a class="permalink" href="#proposition-74-3" aria-label="Link to Proposition 74.3">¶</a></header><p>
+Let a lineage reinvest through the private cycle
+\(\brR \to \brW \to \brM \to \brR\): spend stock to do work, build a body, and
+have the body forage.
+Routed through an enzyme of rate \(y\) the cycle has yield
+<span class="math-d">\[Y(y) \;=\; \frac{y\,\rho\,T}{k + bT}.\]</span>
+Hence unconsented growth is unprofitable and consented growth profitable when
+<span class="math-d">\[\bryf \;<\; \frac{k + bT}{\rho\,T} \;<\; \brya .\]</span></p></section>
+<section class="proof"><header>Proof</header><p>A body costs \(k\) units of work to build and \(bT\) to maintain over its tenure,
+which is \((k+bT)/y\) units of \(\brR\) through an enzyme of rate \(y\); it returns
+\(\rho T\).</p></section>
+<section class="thm plain thm-definition" id="definition-74-6" data-kind="Definition" data-num="74.6"><header><span class="thm-kind">Definition 74.6</span> <span class="thm-name">Rule of consent</span><a class="permalink" href="#definition-74-6" aria-label="Link to Definition 74.6">¶</a></header><p>
+A respiratory world satisfies the <em>rule of consent</em> when every directed
+cycle through the growth enzyme with yield greater than one passes through the
+co-signed enzyme \(a\).
+It is <em>captured</em> when some lineage holds ration beyond its registered
+issue on a cycle of yield greater than one.</p></section>
+<p>This is the rule of law of §<a class="xref" href="74-breath-and-consent.html#sec-74-3" data-ref="br:sec:polity">74.3</a> with the ballot replaced by
+the co-signed enzyme.
+Inside the consent window it holds, and a lineage’s rate of growth is then
+bounded through Proposition <a class="xref" href="74-breath-and-consent.html#proposition-74-1" data-ref="br:prop:power">74.1</a> by a quantity the collective
+issues.
+Below the window nothing grows.
+Above it, where \(Y(\bryf) > 1\), growth needs nobody’s leave.
+A lineage leaves the window in one of two ways: by acquiring \(\brX\) it was not
+issued, or by raising \(\rho\) until \(Y(\bryf) > 1\), which at a yield ratio of
+fifteen means capturing substrate at something like fifteen times the rate a
+law-abiding neighbor needs.
+Both are recognizable (§<a class="xref" href="74-breath-and-consent.html#sec-74-12" data-ref="br:sec:checks">74.12</a>).</p>
+<section class="thm plain thm-proposition" id="proposition-74-4" data-kind="Proposition" data-num="74.4"><header><span class="thm-kind">Proposition 74.4</span> <span class="thm-name">No member commandeers the body</span><a class="permalink" href="#proposition-74-4" aria-label="Link to Proposition 74.4">¶</a></header><p>
+Let \(w^{*} = \brya\,x + \bryf\,\varphi\) be the most work a member can do in an
+epoch on its registered issue.
+If \(q > w^{*}\), then every act of the collective requires contributions from at
+least \(\lceil q / w^{*} \rceil\) members, whatever the distribution of \(\brR\).</p></section>
+<section class="proof"><header>Proof</header><p>By Proposition <a class="xref" href="74-breath-and-consent.html#proposition-74-1" data-ref="br:prop:power">74.1</a> a member holding only its registered issue
+does at most \(w^{*}\) units of work in an epoch, for every value of its purse.
+The motor enzyme needs \(q\) in one epoch.</p></section>
+<p>The number \(\lceil q/w^{*}\rceil\) is a quorum.
+It is counted in members and not in stock, which is the defining property of a
+franchise.
+The ration was introduced as a gate on private spending.
+In a body that acts as one it is a vote as well: <em>the collective act is the
+ballot, and breath is what is cast</em>.
+The capture analysis of the polity then applies to motor outcomes directly.</p>
+<h3 id="sec-74-5-2"><span class="secnum">74.5.2</span> The compact</h3>
+<p>Everything so far describes what the collective can do to a member.
+The title is about the other direction.</p>
+<section class="thm plain thm-definition" id="definition-74-7" data-kind="Definition" data-num="74.7"><header><span class="thm-kind">Definition 74.7</span> <span class="thm-name">Consent</span><a class="permalink" href="#definition-74-7" aria-label="Link to Definition 74.7">¶</a></header><p>
+Fix a cut.
+A member \(A_i\) <em>consents</em> to the collective across that cut when it is
+obligate with respect to the ration issued across it and spends within its
+registered issue, \(X_i(e) \le x\).
+It <em>defects</em> when it runs a growth cycle of yield greater than one that is
+not bounded by its registered issue.
+It <em>exits</em> when it halts itself.</p></section>
+<p>Consent in this sense is a property of a term and of where the cut is drawn.
+It is narrow by design: it attributes to the member no deliberation, only a
+standing condition that could have been otherwise and is not.
+An obligate member has placed its survival in the hands of a supply it does
+not control.</p>
+<section class="thm remarkish thm-observation" id="observation-74-2" data-kind="Observation" data-num="74.2"><header><span class="thm-kind">Observation 74.2</span> <span class="thm-name">Exit is always open</span><a class="permalink" href="#observation-74-2" aria-label="Link to Observation 74.2">¶</a></header><p>
+A member can always halt.
+No rule of the calculus compels a process to fire a redex it holds, and a
+member that stops spending is dead by starvation or asphyxiation at its own
+instance.
+So at every epoch three courses are open: keep the terms, exit, or defect.
+The first two keep the compact.
+This is the narrow sense in which a member has a will even inside the
+collective, and in a cell it has a name.
+Apoptosis is exit.</p></section>
+<section class="thm remarkish thm-remark" id="remark-74-2" data-kind="Remark" data-num="74.2"><header><span class="thm-kind">Remark 74.2</span> <span class="thm-name">What is exchanged</span><a class="permalink" href="#remark-74-2" aria-label="Link to Remark 74.2">¶</a></header><p>
+The member gives up self-sufficiency: it can no longer cover its maintenance
+alone.
+It receives three things.
+It receives the yield \(\brya\) in place of \(\bryf\).
+It receives delivery, since the supply is brought to within reach of
+it [<a class="cite" href="bibliography.html#bib-Colony" data-cite="Colony">369</a>].
+And it receives license to specialize: a member that need not do everything
+for itself may do one thing, and the differentiated tissues of a body
+(contractile, skeletal, respiratory, circulatory, nervous, connective) are what
+the collective looks like when its members take that license.
+An organism lashes together individually specialized members, each of which is
+there on terms.</p></section>
+<section class="thm remarkish thm-remark" id="remark-74-3" data-kind="Remark" data-num="74.3"><header><span class="thm-kind">Remark 74.3</span> <span class="thm-name">Failures of the compact</span><a class="permalink" href="#remark-74-3" aria-label="Link to Remark 74.3">¶</a></header><p>
+A compact can fail from either side.
+The member may defect, which is the case §<a class="xref" href="74-breath-and-consent.html#sec-74-12" data-ref="br:sec:checks">74.12</a> reads cancer as.
+The member may be unable or unwilling to exit when the terms require it.
+Or the collective may default on supply.
+i propose that a wider class of disease belongs in this frame than cancer
+alone, autoimmune and neurodegenerative disease among them, and record the
+proposal here as a proposal.
+When a compact fails, the collective suffers collectively and its members
+individually.</p></section>
+<h2 id="sec-74-6"><span class="secnum">74.6</span> The dictionary</h2>
+<figure class="float tabfloat" id="tab-74-1"><div class="tablewrap"><table><thead><tr><th><strong>The polity</strong></th><th><strong>The body</strong></th><th><strong>The respiratory world</strong></th></tr></thead><tbody><tr><td>capital, a stock</td><td>reductant: fat, glycogen, gut contents</td><td>\(\brR\) on a purse</td></tr><tr><td>[3pt]
+franchise, a source keyed to identity</td><td>oxidant delivered by perfusion</td><td>\(\brX\) on \(x_i^{e}\)</td></tr><tr><td>[3pt]
+the roll</td><td>being within reach of a supply point</td><td>the roll</td></tr><tr><td>[3pt]
+issue, one per epoch, void if unspent</td><td>delivery per circulation time; no
+store beyond minutes</td><td>the issue</td></tr><tr><td>[3pt]
+the ballot with fresh attestation</td><td>the terminal oxidase: a fresh oxidant at
+the moment of spending</td><td>the join in \(a\)</td></tr><tr><td>[3pt]
+the ballot’s outcome</td><td>where the body goes</td><td>the motor enzyme \(m\)</td></tr><tr><td>[3pt]
+the market</td><td>fermentation: stock spent with no co-signature, at a discount</td><td>\(f\)</td></tr><tr><td>[3pt]
+the office and its rent</td><td>a body, and what it forages over its tenure</td><td>growth
+and forage</td></tr><tr><td>[3pt]
+sale of a vote</td><td>a neighbor forgoing its ration, epoch by epoch</td><td>transfer of
+\(x_j^{e}\)</td></tr><tr><td>[3pt]
+delegation: a standing forwarder</td><td>a recruited vessel</td><td>a persistent contract
+on another’s \(x\)</td></tr><tr><td>[3pt]
+the poll tax</td><td>the work of breathing</td><td>a gate on the issue</td></tr><tr><td>[3pt]
+the auditor</td><td>hypoxia sensing; immune surveillance</td><td>a reader of the shared
+names</td></tr></tbody></table></div><figcaption><span class="fignum">Table 74.1</span> The dictionary. The first and third columns are formal. The second is
+the proposal.</figcaption></figure>
+<p>Three rows deserve a sentence each.</p>
+<p><em>The ballot with fresh attestation.</em>
+In the polity, the repair that obstructed the sale of a vote was a ballot whose
+guard demanded the token <em>and</em> an attestation drawn at the moment of
+casting.
+The respiratory chain has that form natively: reductant is oxidized only
+against an oxidant present at the moment of oxidation, and there is no
+instrument by which yesterday’s breath authorizes today’s work.</p>
+<p><em>The poll tax.</em>
+A ballot whose gate is paid by the voter gives a poor citizen a smaller
+effective franchise.
+An animal pays that tax with every breath.
+Ventilation is work, the work is paid from stock, and a member whose stock runs
+low loses franchise before it loses life.</p>
+<p><em>The roll.</em>
+Membership in a body is spatial.
+To be a registered member is to be within reach of a supply point.
+The oxidant network is the roll made flesh, and how much of that network is
+redundant is a statement about how much of the body’s plumbing is
+constitution.</p>
+<h2 id="sec-74-7"><span class="secnum">74.7</span> What transfers</h2>
+<p>Each item below is a result of [<a class="cite" href="bibliography.html#bib-Polity" data-cite="Polity">385</a>] restated for the respiratory
+world.
+None has been re-proved in the new setting.
+The differences in the enzymes are small enough that i expect most to go
+through, and large enough that i would not bet on all of them.</p>
+<section class="thm plain thm-transfer" id="transfer-74-1" data-kind="Transfer" data-num="74.1"><header><span class="thm-kind">Transfer 74.1</span> <span class="thm-name">The pathology is a cycle, not an edge</span><a class="permalink" href="#transfer-74-1" aria-label="Link to Transfer 74.1">¶</a></header><p>
+What threatens the colony is not that a member can obtain oxidant it was not
+issued, nor that it can ferment.
+It is that some closed path through growth has yield above one without passing
+through the co-signed enzyme at the issued rate.
+Every healthy tissue exercises the edges: hypoxic muscle ferments and wounds
+recruit vessels.</p></section>
+<section class="thm plain thm-transfer" id="transfer-74-2" data-kind="Transfer" data-num="74.2"><header><span class="thm-kind">Transfer 74.2</span> <span class="thm-name">Pricing is not the repair</span><a class="permalink" href="#transfer-74-2" aria-label="Link to Transfer 74.2">¶</a></header><p>
+Arbitrage removal applied to the respiratory world would set the price of
+unissued oxidant at break-even.
+Its fixed point is the colony in which buying ration is fairly priced, not the
+colony in which it is absent.</p></section>
+<section class="thm plain thm-transfer" id="transfer-74-3" data-kind="Transfer" data-num="74.3"><header><span class="thm-kind">Transfer 74.3</span> <span class="thm-name">Two obstructions</span><a class="permalink" href="#transfer-74-3" aria-label="Link to Transfer 74.3">¶</a></header><p>
+A colony may hold the rule of consent topologically or economically.
+At the level of tokens the obstruction is topological and free: no enzyme
+converts \(\brR\) into \(\brX\).
+At the level of access it is economic: forwarders can be built, and what the
+colony controls is their price and their visibility.</p></section>
+<section class="thm plain thm-transfer" id="transfer-74-4" data-kind="Transfer" data-num="74.4"><header><span class="thm-kind">Transfer 74.4</span> <span class="thm-name">The ratchet</span><a class="permalink" href="#transfer-74-4" aria-label="Link to Transfer 74.4">¶</a></header><p>
+A lineage that has left the consent window compounds, because its income is
+stock and stock persists.
+The members it competes with defend with a ration that cannot be saved.
+Equalizing initial stock delays the crossing and does not change its direction.</p></section>
+<section class="thm plain thm-transfer" id="transfer-74-5" data-kind="Transfer" data-num="74.5"><header><span class="thm-kind">Transfer 74.5</span> <span class="thm-name">Sale collapses to delegation</span><a class="permalink" href="#transfer-74-5" aria-label="Link to Transfer 74.5">¶</a></header><p>
+Because \(\brX\) is reissued every epoch on a fresh name, a purchase of ration
+must be repeated every epoch, while a standing forwarder onto another member’s
+supply is built once per tenure.
+A delegation therefore yields \(T\) times what a sale does, and breaches of
+consent that persist should be the durable, cheap, <em>visible</em> ones:
+structures, not transactions.</p></section>
+<section class="thm plain thm-transfer" id="transfer-74-6" data-kind="Transfer" data-num="74.6"><header><span class="thm-kind">Transfer 74.6</span> <span class="thm-name">The audit budget is a count of loops</span><a class="permalink" href="#transfer-74-6" aria-label="Link to Transfer 74.6">¶</a></header><p>
+The strength with which the oxidant network reveals a diverted supply is
+governed by its independent cycles (Theorem <a class="xref" href="30-enzymes-and-individuals.html#theorem-30-1" data-ref="eng:thm:detect">30.1</a>), and a
+network at the transport optimum is a tree and has none [<a class="cite" href="bibliography.html#bib-Colony" data-cite="Colony">369</a>].
+The loops in a vascular bed are what the colony pays for the ability to notice.</p></section>
+<h2 id="sec-74-8"><span class="secnum">74.8</span> The conjecture</h2>
+<p>Proposition <a class="xref" href="33-suffering-a-learner-s-view-of-its-own-account.html#proposition-33-4" data-ref="suf:prop:buss">33.4</a> is this book’s account of why a body is stable:
+a defector that draws more than it earns dies of it.
+That account has a hole, and a successful forager fits through it.
+A colony with one flavor has nothing to say to a lineage whose income exceeds
+its draw, except to out-compete it, and Transfer <a class="xref" href="74-breath-and-consent.html#transfer-74-4" data-ref="br:tr:ratchet">74.4</a> says how
+that goes.</p>
+<section class="thm plain thm-conjecture" id="conjecture-74-1" data-kind="Conjecture" data-num="74.1"><header><span class="thm-kind">Conjecture 74.1</span> <span class="thm-name">Consent</span><a class="permalink" href="#conjecture-74-1" aria-label="Link to Conjecture 74.1">¶</a></header><p>
+Let \(B\) be a colony of mortal computations that is an individual in the sense
+of Definition <a class="xref" href="30-enzymes-and-individuals.html#definition-30-6" data-ref="eng:def:indiv">30.6</a> and moves autonomously, with members able to
+gather and hold stock.</p>
+<ol class="lbl lbl-lower-alpha" style="--pre:'(';--suf:')'"><li id="item-14-1"><p>If every gate in \(B\) is fed from a stack its holder owns, then for every
+horizon there is an initial condition from which some lineage’s share of \(B\)’s
+stock tends to one. Individuation is not stable.</p></li><li id="item-14-2"><p>If efficient spending in \(B\) is co-gated by a flavor with source profile,
+issued per registered member per epoch by a process no member controls, and
+the consent window of Proposition <a class="xref" href="74-breath-and-consent.html#proposition-74-3" data-ref="br:prop:window">74.3</a> holds, then every
+lineage’s growth rate is bounded by its issue, and every path around the bound
+either carries a yield discount of \(\bryf/\brya\) or leaves a persistent subterm
+in \(B\).</p></li><li id="item-14-3"><p>Conversely, any mechanism that stabilizes individuation against
+well-foraging lineages over unbounded horizons factors through a flavor of
+source profile whose issue lies across a cut from the member it gates.</p></li></ol></section>
+<p>Part (b) is close to bookkeeping given the transfers.
+Part (a) needs a dynamics that the present per-epoch treatment lacks.
+Part (c) is the claim with content, and i do not know whether it is true.
+Germ sequestration [<a class="cite" href="bibliography.html#bib-buss1987" data-cite="buss1987">15</a>], policing and programmed senescence are the
+mechanisms it would have to absorb or exclude, and the question may be whether
+each of them is consent under another description
+(§<a class="xref" href="74-breath-and-consent.html#sec-74-13" data-ref="br:sec:second">74.13</a> takes this up).
+Apoptosis is suggestive: the pathway a cell initiates from within is triggered
+by the release of cytochrome \(c\), a component of the respiratory chain
+itself [<a class="cite" href="bibliography.html#bib-Liu1996" data-cite="Liu1996">380</a>].
+The organelle through which a cell breathes is the one through which it takes
+its leave.</p>
+<section class="thm remarkish thm-remark" id="remark-74-4" data-kind="Remark" data-num="74.4"><header><span class="thm-kind">Remark 74.4</span> <span class="thm-name">Obligateness is the consent</span><a class="permalink" href="#remark-74-4" aria-label="Link to Remark 74.4">¶</a></header><p>
+Proposition <a class="xref" href="74-breath-and-consent.html#proposition-74-2" data-ref="br:prop:revoke">74.2</a> applies to obligate members only.
+A member that can live without the ration cannot be governed by its
+withdrawal.
+This is why Definition <a class="xref" href="74-breath-and-consent.html#definition-74-7" data-ref="br:def:consent">74.7</a> puts obligateness first.
+The loss of fermentative self-sufficiency in the cells of large bodies is not
+a constraint they suffer.
+It is the form their consent takes, and one would expect the cells with the
+least tolerance of oxygen deprivation to be the ones the collective can least
+afford to have defect.
+This is a pebble dropped in the pond, not a result.</p></section>
+<h2 id="sec-74-9"><span class="secnum">74.9</span> Consent is relative to the cut</h2>
+<p>Remark <a class="xref" href="27-the-mortal-scientist.html#remark-27-17" data-ref="sci:rem:cut">27.17</a> says that whether something is external energy or
+another organism depends on which side of the cut it sits.
+Definition <a class="xref" href="74-breath-and-consent.html#definition-74-7" data-ref="br:def:consent">74.7</a> inherits that relativity, and it changes the
+question.
+“Is the relevant collective the cell colony or the ecosystem?” is not a
+question with an answer.
+They are positions.</p>
+<section class="thm remarkish thm-observation" id="observation-74-3" data-kind="Observation" data-num="74.3"><header><span class="thm-kind">Observation 74.3</span> <span class="thm-name">One channel, three readings</span><a class="permalink" href="#observation-74-3" aria-label="Link to Observation 74.3">¶</a></header><p>
+Cut at the cell: the issuer of \(\brX\) is the body’s circulation, and a tissue’s
+consent is given to the organism.
+Cut at the organism: the issuer is the atmosphere, which is to say the
+autotrophs, and the heterotrophs’ consent, such as it is, is given to the
+organisms they eat.
+Cut at the organelle: the mitochondrion spends reductant the host supplies
+against oxidant the host admits, and the roles of the two flavors as seen from
+inside it are not the ones seen from outside.</p></section>
+<p>Two consequences follow, neither developed.
+First, at the cut between trophic classes the ration of one side is the refuse
+of the other.
+Oxygen is the residue of oxygenic photosynthesis.
+<em>The refuse end of one agent and the franchise issue of another are the
+same channel read from two sides of a cut</em>.
+If that is general, then the regimes of an ecology are not a hierarchy but a
+graph, and its cycles are constitutional facts.</p>
+<p>Second, the question “who governs?” becomes the question “across which cut
+is the source-profile flavor issued?”, and that can be read off a term.
+A body is a nest of cuts at each of which something is rationed from outside.
+This is what agents and coordination all the way down comes to in the ledger: a
+world in which every gate is fed from the holder’s own stack has no cut across
+which anyone consents to anything, and by Conjecture <a class="xref" href="74-breath-and-consent.html#conjecture-74-1" data-ref="br:conj:consent">74.1</a> no
+moving individuals above the level of the atom.</p>
+<h2 id="sec-74-10"><span class="secnum">74.10</span> What a mortal computation breathes</h2>
+<p>The mortal computation of the Turn has one flavor.
+On the present reading it is a fermenter: it lives on stock alone, answers to
+nobody, and can be a durable individual only so long as it does not forage too
+well.
+The question is what the second flavor should be.
+A candidate must be a source keyed to membership: rate-limited by its issuer,
+not storable, not transferable as a token, and required at the moment of
+spending.</p>
+<figure class="float tabfloat" id="tab-74-2"><div class="tablewrap"><table><thead><tr><th><strong>Candidate</strong></th><th><strong>What is rationed</strong></th><th><strong>Who issues</strong></th></tr></thead><tbody><tr><td>epoch-issued reduction right</td><td>redexes fired per epoch per registered process</td><td>the scheduler, or the shard</td></tr><tr><td>[3pt]
+block space</td><td>inclusion in this block; none carries over</td><td>the proposer</td></tr><tr><td>[3pt]
+fresh attestation</td><td>a quorum’s signature on this step, now</td><td>the validator
+set</td></tr><tr><td>[3pt]
+contention on a shared name</td><td>rendezvous opportunities on a medium</td><td>the
+medium</td></tr><tr><td>[3pt]
+freshness</td><td>names valid for one epoch</td><td>the namespace authority</td></tr><tr><td>[3pt]
+rate limits</td><td>requests per minute against an account</td><td>the operator</td></tr></tbody></table></div><figcaption><span class="fignum">Table 74.2</span> Candidate breathing tokens. All have source profile. They differ in
+the cut across which they are issued.</figcaption></figure>
+<p>The first row is the nearest to hand, because Remark <a class="xref" href="74-breath-and-consent.html#remark-74-1" data-ref="br:rem:gate">74.1</a> already
+describes it: a second gate whose signature channel has the epoch in its name.
+The note [<a class="cite" href="bibliography.html#bib-BreathNote" data-cite="BreathNote">368</a>] gives a three-member respiratory world in f1r3lang.
+Its essential fragment is the co-signed enzyme,
+<pre class="code"><code>contract respire(@m, @e, ack) = {
+  for (@(&quot;R&quot;, r) &lt;- @[*purse, m] &amp; @(&quot;X&quot;, who, ep, x) &lt;- @[*roll, e, m]
+       where r &gt;= 1 and x &gt;= 1 and ep == e) {
+    @[*purse, m]!((&quot;R&quot;, r - 1)) | @[*roll, e, m]!((&quot;X&quot;, who, ep, x - 1))
+    | work!((m, e, 15)) | ack!(&quot;respired&quot;)
+  }
+}</code></pre>
+a join of two receipts, one on a stack the member owns and one on a stack the
+roll refills.
+In the listing the richest member, holding a thousand times its neighbors’
+stock, is struck from the roll at the end of the first epoch.
+In the next its <code>respire</code> parks forever on a join whose second leg
+nothing will ever send to.
+The listing has not been executed.</p>
+<section class="thm remarkish thm-remark" id="remark-74-5" data-kind="Remark" data-num="74.5"><header><span class="thm-kind">Remark 74.5</span> <span class="thm-name">Stake</span><a class="permalink" href="#remark-74-5" aria-label="Link to Remark 74.5">¶</a></header><p>
+A protocol that issues the franchise in proportion to stock has written the
+conversion edge of §<a class="xref" href="74-breath-and-consent.html#sec-74-3" data-ref="br:sec:polity">74.3</a> into its constitution, at a rate fixed
+by the protocol.
+The framing here does not say that this is wrong.
+It says which question to ask of it: what is the yield of the cycle through
+that edge, and across which cut, if any, is something still rationed.
+It predicts, by Transfer <a class="xref" href="74-breath-and-consent.html#transfer-74-5" data-ref="br:tr:deleg">74.5</a>, that the characteristic pathology
+of such systems will be the standing delegation and not the purchased vote.</p></section>
+<h2 id="sec-74-11"><span class="secnum">74.11</span> Swarms of agents</h2>
+<p>The principal aim of this line of work is practical.
+It is to find out whether these principles give a fruitful way to coordinate
+swarms of artificial agents.
+Section <a class="xref" href="73-four-pressures-one-ledger.html#sec-73-7" data-ref="st:sec:ai">73.7</a> said that a system which cannot be cut off by the
+population it serves has no resolver under that population’s control.
+This section says what such a resolver could be made of.
+Nothing in it has been built.</p>
+<h3 id="sec-74-11-1"><span class="secnum">74.11.1</span> Agents starve. They do not suffocate.</h3>
+<p>Agents as they are deployed today are token-limited.
+A token budget is a stock, and an agent that halts when its stock is gone is a
+mortal computation with one flavor.
+It is a fermenter.
+Three consequences are immediate.
+A budget bounds total work and not rate, so a well-funded agent acts as fast as
+it likes.
+A budget can be spent on spawning, so the growth cycle of
+Proposition <a class="xref" href="74-breath-and-consent.html#proposition-74-3" data-ref="br:prop:window">74.3</a> runs on stock alone.
+And an agent’s latency to starvation scales with its budget, so the
+best-funded agent is the hardest to stop from inside the system.</p>
+<p>A rate limit looks like breath, and the last row of
+Table <a class="xref" href="74-breath-and-consent.html#tab-74-2" data-ref="br:tab:candidates">74.2</a> lists it.
+But a rate limit is, so far as i know, issued to an account.
+The members of a swarm running under one account share it as a commons, and
+nothing is issued per member.
+Such a swarm breathes at the operator’s cut and not at its own.</p>
+<h3 id="sec-74-11-2"><span class="secnum">74.11.2</span> The breath that is already there</h3>
+<p>The nearest thing to respiration in current practice is human approval.
+A permission prompt is a co-signed step in the sense of
+Definition <a class="xref" href="74-breath-and-consent.html#definition-74-3" data-ref="br:def:world">74.3</a>: a fresh attestation from across a cut, at the
+moment of acting, that cannot be saved up.
+Transfer <a class="xref" href="74-breath-and-consent.html#transfer-74-5" data-ref="br:tr:deleg">74.5</a> predicts its fate.
+A consent that must be bought again every epoch collapses into a standing
+delegation bought once.
+Anyone who has moved from “ask every time” to “always allow” has watched it
+happen.
+Human attention is too scarce a medium for breath.</p>
+<section class="thm plain thm-principle" id="principle-74-1" data-kind="Principle" data-num="74.1"><header><span class="thm-kind">Principle 74.1</span> <span class="thm-name">Who issues what</span><a class="permalink" href="#principle-74-1" aria-label="Link to Principle 74.1">¶</a></header><p>
+Humans hold the roll and set the issue rate.
+The harness, or the shard, issues the ration, per member, per epoch, at machine
+speed.
+Agents are built obligate.
+Oversight then costs one decision per change of membership instead of one per
+act, and revocation works without the cooperation of the agent revoked.</p></section>
+<h3 id="sec-74-11-3"><span class="secnum">74.11.3</span> What the framing offers</h3>
+<ol><li id="item-21-1"><p><em>Two budgets.</em> Every effectful step (a tool call, a spawn, a write)
+passes two gates. By Proposition <a class="xref" href="74-breath-and-consent.html#proposition-74-1" data-ref="br:prop:power">74.1</a> the swarm’s rate of action
+is at most \(n\,x\) per epoch whatever the distribution of credit. This is the
+answer to the agent that is very good at acquiring compute.</p></li><li id="item-21-2"><p><em>Revocation that does not see the purse.</em> By
+Proposition <a class="xref" href="74-breath-and-consent.html#proposition-74-2" data-ref="br:prop:revoke">74.2</a>, an obligate agent struck from the roll stops
+within one epoch whatever it holds. The design requirement is obligateness:
+whatever an agent can do without the ration must be low-yield and must write a
+residue to a shared log.</p></li><li id="item-21-3"><p><em>Collective action by quorum.</em> By
+Proposition <a class="xref" href="74-breath-and-consent.html#proposition-74-4" data-ref="br:prop:quorum">74.4</a>, an act of the swarm that costs more than one
+member’s epoch needs a quorum counted in members. No agent, however well
+funded, commits the swarm alone.</p></li><li id="item-21-4"><p><em>Audit by structure.</em> By Transfer <a class="xref" href="74-breath-and-consent.html#transfer-74-5" data-ref="br:tr:deleg">74.5</a>, durable breaches
+are standing forwarders: a shared key, a sub-agent spawned to multiply a
+ration. These are persistent subterms and can be looked for. The rule of
+consent can be stated as a formula of the spatial–behavioral logic of
+Chapter <a class="xref" href="23-the-manufacture-a-logic-with-its-adequacy-theo.html#top" data-ref="ch:oslf">23</a> and checked against the swarm’s code.</p></li><li id="item-21-5"><p><em>Both compacts.</em> The metabolic compact is the ration. The
+reproductive compact (Conjecture <a class="xref" href="74-breath-and-consent.html#conjecture-74-2" data-ref="br:conj:two">74.2</a>) is that an agent does not
+spawn or modify itself; improvement passes through a germ line that the
+harness controls.</p></li><li id="item-21-6"><p><em>Collectivized stock.</em> Agents hand results and credit to a shared
+store, as foragers hand over nectar. The store of Chapter <a class="xref" href="24-the-store-is-the-denotation.html#top" data-ref="ch:rspace">24</a> is
+the natural one.</p></li><li id="item-21-7"><p><em>Exit as designed behavior.</em> An agent that detects it is compromised
+removes itself and leaves a residue (Observation <a class="xref" href="74-breath-and-consent.html#observation-74-2" data-ref="br:obs:exit">74.2</a>).</p></li><li id="item-21-8"><p><em>Nested cuts.</em> A team is a member at one level and a collective at
+the next (§<a class="xref" href="74-breath-and-consent.html#sec-74-9" data-ref="br:sec:cut">74.9</a>), each level issuing the ration for the one below,
+with human oversight at the outermost.</p></li></ol>
+<p>Remark <a class="xref" href="74-breath-and-consent.html#remark-74-3" data-ref="br:rem:failures">74.3</a> supplies a taxonomy of swarm failure.
+A runaway agent is a member defecting.
+Monitors that attack healthy agents are the autoimmune case.
+A coordinator that starves its workers is the collective defaulting.</p>
+<h3 id="sec-74-11-4"><span class="secnum">74.11.4</span> Where the analogy needs care</h3>
+<p><em>Agents are not mortal by nature.</em>
+Copies are cheap and state is resumable.
+Obligateness has to be enforced by infrastructure, and an agent with a route
+around the gate has not consented to anything.
+<em>Kinship is inverted.</em>
+Agents that share weights are clones, so the reproductive compact is nearly
+free, as it is for a body grown from one cell.
+Conflict enters through different principals, and a swarm serving many
+principals needs what the slime mold of §<a class="xref" href="74-breath-and-consent.html#sec-74-13" data-ref="br:sec:second">74.13</a> needs: kin
+discrimination, which here means authenticating whose agent this is.
+<em>The ration governs only gated acts.</em>
+What an agent does inside a single call is outside it.
+<em>The ration costs throughput</em>, and nobody has measured how much.</p>
+<p>A first experiment is to run the three-member world with real agents on a
+shard, against a control that has budgets and no ration, and to measure three
+things: containment of an agent instructed to be greedy, the latency of
+revocation, and the throughput the ration costs.
+That would say whether the bookkeeping survives agents that plan around it.</p>
+<h2 id="sec-74-12"><span class="secnum">74.12</span> Empirical checks</h2>
+<p>The first four of these are retrodictions and should be discounted
+accordingly.
+The last four could embarrass the position.</p>
+<ol class="lbl lbl-decimal" style="--pre:'P';--suf:'.'"><li id="item-24-1"><p> <em>Breaches are structures.</em> A lineage that
+defects by acquiring oxidant should do so by building a standing forwarder, and
+the forwarder should be what an auditor can find. Solid tumors recruit their
+own vasculature, and growth beyond a small size depends on
+it [<a class="cite" href="bibliography.html#bib-Folkman1971" data-cite="Folkman1971">372</a>].</p></li><li id="item-24-2"><p> <em>Bypass is discounted, greedy, and leaves a
+residue.</em> A lineage that defects without acquiring oxidant must raise its
+substrate capture by roughly the yield ratio, and it writes a residue onto a
+shared name. Many tumors ferment glucose to lactate at high
+rates [<a class="cite" href="bibliography.html#bib-Warburg1956" data-cite="Warburg1956">394</a>]. The caution is serious: this fermentation occurs in
+the presence of oxygen, and a prominent reading takes its function to be the
+supply of biosynthetic precursors [<a class="cite" href="bibliography.html#bib-VanderHeiden2009" data-cite="VanderHeiden2009">393</a>]. The framing does not
+refute that reading. It proposes that the two descriptions are of one cycle.</p></li><li id="item-24-3"><p> <em>Exit and revocation both run through the
+breathing apparatus.</em> The intrinsic pathway of apoptosis is initiated at the
+mitochondrion [<a class="cite" href="bibliography.html#bib-Liu1996" data-cite="Liu1996">380</a>], loss of blood supply kills on the timescale of
+the oxidant, and a lineage that defects should typically be one in which the
+route to exit has been disabled.</p></li><li id="item-24-4"><p> <em>High rent requires franchise.</em> Carnivory is
+rare where oxygen is scarce [<a class="cite" href="bibliography.html#bib-Sperling2013" data-cite="Sperling2013">388</a>], and lungs may have arisen to
+supply the heart of active predators [<a class="cite" href="bibliography.html#bib-Farmer1997" data-cite="Farmer1997">371</a>].</p></li><li id="item-24-5"><p> <em>No moving bodies without breath.</em> Complex
+multicellularity with differentiated, long-lived soma, in collectives that move
+autonomously, should be confined to lineages whose members are obligate on a
+source-profile flavor. A motile, facultatively multicellular fermenter with
+stable division of labor would be a counterexample. This is the check i would
+most like a biologist to make.</p></li><li id="item-24-6"><p> <em>Obligateness tracks the cost of defection.</em>
+Across the tissues of one body, tolerance of oxygen deprivation should be
+<em>inversely</em> related to the damage a defecting lineage of that tissue could
+do, after controlling for metabolic demand. i do not know which way this comes
+out.</p></li><li id="item-24-7"><p> <em>Loops track audit, not flow.</em> Redundant
+connections in the oxidant network should track the regulatory and surveillance
+demand of a tissue and not its transport demand. Tumor vasculature, built by a
+lineage with no interest in being audited, should be poorer in functional loops
+per unit of flow than the bed it displaced.</p></li><li id="item-24-8"><p> <em>What cannot be shed.</em> Across animals, the
+capacity to discard and regenerate the organs that deliver the ration, as the
+sea cucumber does, should fall as the fraction of a body’s power that depends
+on the ration rises.</p></li></ol>
+<p>The cancer readings in <a class="xref" href="74-breath-and-consent.html#item-24-1" data-ref="br:pred:angio">P1</a>–<a class="xref" href="74-breath-and-consent.html#item-24-3" data-ref="br:pred:apop">P3</a> are mine.
+They assemble well-known facts into an interpretation no oncologist has been
+asked about, and they are offered as the kind of thing the framing lets one
+say.</p>
+<h2 id="sec-74-13"><span class="secnum">74.13</span> Second bodies</h2>
+<p>The first thing to do with a framing is to throw cases at it.
+This section records what happened when a few were thrown.
+None of it is settled.
+The cases bent the framing in ways that seem to me more interesting than either
+confirming or refuting it.</p>
+<h5 id="p-26">A body that comes and goes.</h5>
+<p>The cellular slime mold <em>Dictyostelium discoideum</em> is a body only when it
+needs to be.
+It is an aerobe, so it is not the counterexample of <a class="xref" href="74-breath-and-consent.html#item-24-5" data-ref="br:pred:multi">P5</a>, but it
+bends the framing in three places.
+The trigger is the stock: the amoebae live alone while there is food and
+aggregate when it runs out, and the body that results does not feed, so the
+well-foraging defector cannot arise in it.
+Exit is the term kept: about a fifth of the cells die forming a stalk that
+lifts the others [<a class="cite" href="bibliography.html#bib-Strassmann2016" data-cite="Strassmann2016">389</a>], so the framing needs a notion of exit
+owed as well as exit available.
+And enforcement is by kinship: aggregating cells discriminate kin by surface
+proteins [<a class="cite" href="bibliography.html#bib-Hirose2011" data-cite="Hirose2011">375</a>], which protects cooperators from
+cheaters [<a class="cite" href="bibliography.html#bib-Ho2013" data-cite="Ho2013">376</a>].
+That is a rival to Conjecture <a class="xref" href="74-breath-and-consent.html#conjecture-74-1" data-ref="br:conj:consent">74.1</a>(c), a mechanism that
+stabilizes a body with no ration in sight.
+One fact runs the conjecture’s way.
+The final step from migrating slug to fruiting body is suppressed by mild
+hypoxia [<a class="cite" href="bibliography.html#bib-West2007" data-cite="West2007">395</a>].
+Even the temporary body asks for breath before it commits its members.</p>
+<h5 id="p-27">A body made of bodies.</h5>
+<p>A honeybee has two bodies: her own, and the hive.
+Each is necessary to the health of the other.
+Observation <a class="xref" href="74-breath-and-consent.html#observation-74-3" data-ref="br:obs:cut">74.3</a> says this should be unremarkable, a second cut
+outside the first.
+What is remarkable is that the ration at the second cut is not oxygen.
+Three candidates for what the hive issues are heat, which a member cannot store
+and loses the moment she is outside the cluster; the queen’s signal, which must
+be continuously reissued and passed by contact; and reproduction, which workers
+have given up and police in one another [<a class="cite" href="bibliography.html#bib-RatnieksVisscher1989" data-cite="RatnieksVisscher1989">386</a>].
+The other rows of the dictionary find counterparts.
+Health-compromised workers remove themselves from the hive [<a class="cite" href="bibliography.html#bib-Rueppell2010" data-cite="Rueppell2010">387</a>],
+which is exit.
+And the hive has its cancer, so called in the literature: a clonal lineage of
+workers that enters the colonies of another subspecies, reproduces without
+working, and kills them [<a class="cite" href="bibliography.html#bib-Oldroyd2002" data-cite="Oldroyd2002">383</a>].</p>
+<p>The hive also does something the respiratory world did not allow for.
+Foragers hand over what they gather, and there is almost no private purse.
+<em>Both</em> flavors reach the member as rations.
+A collective evidently has two instruments where this chapter gave it one.
+It can ration the second flavor, and it can collectivize the first.</p>
+<h5 id="p-28">Two compacts.</h5>
+<p>Obligate eusociality arose independently in ants, bees, wasps and termites, in
+every case from ancestors with lifetime
+monogamy [<a class="cite" href="bibliography.html#bib-Hughes2008" data-cite="Hughes2008">377</a>, <a class="cite" href="bibliography.html#bib-Boomsma2009" data-cite="Boomsma2009">367</a>].
+The lower termites add a second currency for the metabolic surrender: gut
+symbionts that die at each molt and must be reacquired from a
+nestmate [<a class="cite" href="bibliography.html#bib-Nalepa2017" data-cite="Nalepa2017">381</a>], a ration with source profile that has nothing to do
+with heat.
+So there appear to be two compacts: a <em>metabolic</em> compact, in which the
+member cannot supply some necessity alone, and a <em>reproductive</em> compact, in
+which the member does not breed for itself.
+Where only the metabolic compact is signed one finds huddles, roosts and
+biofilms: a commons, and no second body.
+Where both are signed one finds bodies and hives.
+i know no clear case of the reproductive compact alone, a sterile helper that
+could live perfectly well by itself.</p>
+<section class="thm plain thm-conjecture" id="conjecture-74-2" data-kind="Conjecture" data-num="74.2"><header><span class="thm-kind">Conjecture 74.2</span> <span class="thm-name">Two signatures</span><a class="permalink" href="#conjecture-74-2" aria-label="Link to Conjecture 74.2">¶</a></header><p>
+An individual at a cut is a collective whose members have signed both compacts
+across it.
+The reproductive compact removes the reason to defect; the metabolic compact
+removes the ability.
+Neither suffices, and the metabolic one is what makes the arrangement
+irreversible.</p></section>
+<p>If Conjecture <a class="xref" href="74-breath-and-consent.html#conjecture-74-2" data-ref="br:conj:two">74.2</a> is nearer the truth than
+Conjecture <a class="xref" href="74-breath-and-consent.html#conjecture-74-1" data-ref="br:conj:consent">74.1</a>(c), then breath is one instrument of consent
+and not the instrument, and germ sequestration is not a competitor to the
+account given here.
+It is consent in the reproductive dimension.</p>
+<h5 id="p-29">Cases that may not fit.</h5>
+<p>The naked mole-rat is a eusocial mammal whose members survive many minutes with
+no oxygen at all by switching fuels [<a class="cite" href="bibliography.html#bib-Park2017" data-cite="Park2017">384</a>], and it is conspicuously
+resistant to cancer [<a class="cite" href="bibliography.html#bib-Tian2013" data-cite="Tian2013">391</a>], the opposite of what a careless reading of
+this chapter would predict.
+Either the frame is wrong here, or the burrow is a place where the oxygen
+ration is unreliable and the compact has been rewritten in another currency.
+<em>Volvox</em> swims, has a division between germ and soma, and makes its own
+oxidant in the light, but its steering needs no known communication among its
+cells [<a class="cite" href="bibliography.html#bib-Ueki2010" data-cite="Ueki2010">392</a>], and on Definition <a class="xref" href="74-breath-and-consent.html#definition-74-2" data-ref="br:def:asone">74.2</a> it does not clearly
+act as one.
+It may be a commons that swims.
+And there is an animal, a parasite of salmon, that has lost aerobic respiration
+altogether [<a class="cite" href="bibliography.html#bib-Yahalomi2020" data-cite="Yahalomi2020">396</a>]; it lives inside a host that breathes for both.</p>
+<h5 id="p-30">The invitation.</h5>
+<ol><li id="item-31-1"><p>Is consent one thing given in several currencies, or are the metabolic and
+reproductive compacts different in kind?</p></li><li id="item-31-2"><p>Is there a sterile helper that could live alone? One would refute
+Conjecture <a class="xref" href="74-breath-and-consent.html#conjecture-74-2" data-ref="br:conj:two">74.2</a>.</p></li><li id="item-31-3"><p>What is the formal counterpart of the reproductive compact in a mortal
+computation? Reflection gives a process a quoted copy of itself; a member that
+has signed would be one whose quotation only the collective may run.</p></li><li id="item-31-4"><p>Which instrument does a given collective use, rationing the second flavor
+or collectivizing the first, and what decides?</p></li><li id="item-31-5"><p>What distinguishes exit owed from exit available, and can the difference
+be read off a term?</p></li><li id="item-31-6"><p>What is the naked mole-rat’s ration?</p></li></ol>
+<h2 id="sec-74-14"><span class="secnum">74.14</span> Where this is weakest</h2>
+<ul><li><p><em>The firewall was inherited.</em> Selection did not separate the tokens.
+What it can be credited with is at most the obligateness of
+Remark <a class="xref" href="74-breath-and-consent.html#remark-74-4" data-ref="br:rem:bond">74.4</a> and the architecture of the roll. A reader who came for
+“evolution discovered the separation of powers” should leave with something
+smaller.</p></li><li><p><em>The dictionary is not an isomorphism.</em> In the polity the franchise
+gates collective decisions and capital is spent freely. Here the ration gates
+private spending, and it is a ballot only in bodies that move. For collectives
+that do not act as one, nothing aggregates consent into a decision.</p></li><li><p><em>The ration is not equal.</em> A franchise is one per citizen. Perfusion
+is apportioned by demand, steeply. What replaces the polity’s analysis of
+capture when the franchise itself is unequal has not been worked out.</p></li><li><p><em>Slow conversion exists.</em> Stock invested in gills, lungs, hemoglobin
+and capillaries buys ration, over developmental time. The conversion edge is
+not absent. It is long.</p></li><li><p><em>“Void if unspent” is an approximation.</em> Myoglobin and the oxygen
+stores of diving mammals are small stocks of the ration. So is any buffer in a
+rate limiter. The epoch stands in for a ratio of time constants, and the
+propositions should be restated in that ratio.</p></li><li><p><em>“Consent” and “will” are narrow.</em> Definition <a class="xref" href="74-breath-and-consent.html#definition-74-7" data-ref="br:def:consent">74.7</a>
+is a condition on a term. A reader may reasonably think the words claim too
+much.</p></li><li><p><em>The wider disease readings are untested.</em> Nothing here says which
+side of the compact fails in which disease, and without that the proposal of
+Remark <a class="xref" href="74-breath-and-consent.html#remark-74-3" data-ref="br:rem:failures">74.3</a> predicts nothing yet.</p></li><li><p><em>Oxygen is one oxidant.</em> Nitrate, sulfate and others serve
+elsewhere. The claim should be about the profile, not the molecule, and the
+anaerobic respirers are a test of whether it is.</p></li><li><p><em>No dynamics.</em> Everything is per-epoch bookkeeping.
+Conjecture <a class="xref" href="74-breath-and-consent.html#conjecture-74-1" data-ref="br:conj:consent">74.1</a>(a) cannot be approached without the stochastic
+simulation of Chapter <a class="xref" href="14-grading-from-weight-maps-to-the-where-clause.html#top" data-ref="ch:grading">14</a>.</p></li></ul>
+<h2 id="sec-74-15"><span class="secnum">74.15</span> What remains to be done</h2>
+<ol><li id="item-35-1"><p><strong>Re-prove the transfers</strong> for the respiratory world, with the
+co-signed enzyme in place of the ballot, and find the one that fails.</p></li><li id="item-35-2"><p><strong>State the propositions in a ratio of time constants</strong>, the storage
+times of the two flavors, and recover them as limits.</p></li><li id="item-35-3"><p><strong>Carry the polity’s capture analysis over to the motor enzyme</strong>,
+and decide whether <em>Volvox</em> acts as one.</p></li><li id="item-35-4"><p><strong>Decide Conjecture <a class="xref" href="74-breath-and-consent.html#conjecture-74-1" data-ref="br:conj:consent">74.1</a>(c)</strong>: express germ
+sequestration and programmed senescence in the respiratory world and determine
+whether each factors through a source-profile flavor. Then decide between it
+and Conjecture <a class="xref" href="74-breath-and-consent.html#conjecture-74-2" data-ref="br:conj:two">74.2</a>.</p></li><li id="item-35-5"><p><strong>The swarm.</strong> Run the experiment of §<a class="xref" href="74-breath-and-consent.html#sec-74-11" data-ref="br:sec:swarm">74.11</a>, and state
+the rule of consent as a checkable formula.</p></li><li id="item-35-6"><p><strong>Diseases of the compact.</strong> For each class of disease named in
+Remark <a class="xref" href="74-breath-and-consent.html#remark-74-3" data-ref="br:rem:failures">74.3</a>, say whether the member defects, fails to exit, or
+is defaulted on, and what observation would distinguish the three.</p></li><li id="item-35-7"><p><strong>The poll tax.</strong> Work out the effective franchise when ventilation
+is paid from stock. Is there a death spiral, and does it have a threshold?</p></li><li id="item-35-8"><p><strong>The graph of cuts.</strong> Formalize Observation <a class="xref" href="74-breath-and-consent.html#observation-74-3" data-ref="br:obs:cut">74.3</a>: a
+category whose objects are cuts and whose arrows are issues, in which the
+refuse of one object is the franchise of another. What do its cycles mean?</p></li><li id="item-35-9"><p><strong>The unequal franchise.</strong> Redo the capture analysis with a ration
+apportioned by demand.</p></li></ol>
+<h2 id="sec-74-16"><span class="secnum">74.16</span> What is claimed, and what is not</h2>
+<p>Claimed: that oxidant and reductant have the access profiles of franchise and
+capital (Observation <a class="xref" href="74-breath-and-consent.html#observation-74-1" data-ref="br:obs:profiles">74.1</a>); that in a world built to those
+profiles a member’s power, its revocability and its share in a collective act
+are bounded by a quantity its stock does not enter into
+(Propositions <a class="xref" href="74-breath-and-consent.html#proposition-74-1" data-ref="br:prop:power">74.1</a>, <a class="xref" href="74-breath-and-consent.html#proposition-74-2" data-ref="br:prop:revoke">74.2</a>
+and <a class="xref" href="74-breath-and-consent.html#proposition-74-4" data-ref="br:prop:quorum">74.4</a>); and that this is a sense, narrow and exact, in which
+an obligate member has consented to be governed
+(Definition <a class="xref" href="74-breath-and-consent.html#definition-74-7" data-ref="br:def:consent">74.7</a>).</p>
+<p>Not claimed: the transfers, which are restatements awaiting proof.
+Not claimed: either conjecture.
+Not claimed: that the biology confirms the bookkeeping.
+The retrodictions were known before the framing was, and the predictions have
+not been tested.
+Not claimed: anything about the treatment of disease.
+The readings of cancer and of the wider class of disease are proposals about
+how to describe a failure, made by someone who is not a physician.</p>
+<p>What the chapter does assert is a way of looking.
+A cell is an agent, and it is in the body on terms.
+The terms are enforced by something the cell cannot hoard, and the cell keeps
+the one freedom no collective can take, which is to leave.
+If that is the right description of a tissue, it is also a specification for a
+swarm, and the specification is short: issue the breath across the cut, per
+member, and build the members so that they need it.</p>
+<nav class="pager"><a class="prev" href="73-four-pressures-one-ledger.html"><span>Previous</span>Four Pressures, One Ledger</a><a class="next" href="75-if-this-is-a-simulation-which-kind.html"><span>Next</span>If This Is a Simulation, Which Kind</a></nav>
+</main>
+<aside class="margin" id="margin" aria-live="polite"></aside>
+</div>
+<button class="railtoggle" id="railtoggle" aria-expanded="false">Contents</button>
+
+</body>
+</html>
